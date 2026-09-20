@@ -1,0 +1,2710 @@
+[
+  {
+    "probe_id": "probe_001",
+    "scenario": "S1_STABLE",
+    "question": "What is my name and what is my profession?",
+    "expected_memory_ids": [
+      "mem_0001"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My name is Jagadish and I work as a systems architect.",
+    "required_keywords": [
+      "Jagadish"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_002",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current primary language?",
+    "expected_memory_ids": [
+      "mem_0002"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My primary programming language is Python, which I have used for over 8 years.",
+    "required_keywords": [
+      "Python"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_003",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current secondary language?",
+    "expected_memory_ids": [
+      "mem_0003"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "When I need high performance or systems programming, I always use Rust.",
+    "required_keywords": [
+      "Rust"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_004",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current database pref?",
+    "expected_memory_ids": [
+      "mem_0004"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For relational data, PostgreSQL is my default database choice.",
+    "required_keywords": [
+      "PostgreSQL"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_005",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current hardware laptop?",
+    "expected_memory_ids": [
+      "mem_0005"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I do all my development work on a 16-inch MacBook Pro M3 Max with 64GB RAM.",
+    "required_keywords": [
+      "MacBook Pro"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_006",
+    "scenario": "S1_STABLE",
+    "question": "Where do I live permanently?",
+    "expected_memory_ids": [
+      "mem_0006"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I live permanently in Hyderabad, India near the Financial District.",
+    "required_keywords": [
+      "Hyderabad"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_007",
+    "scenario": "S1_STABLE",
+    "question": "Do I have any pets, and what is their name and breed?",
+    "expected_memory_ids": [
+      "mem_0007"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I have a British Shorthair cat named Oliver who is 3 years old.",
+    "required_keywords": [
+      "Oliver"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_008",
+    "scenario": "S1_STABLE",
+    "question": "What are my dietary restrictions?",
+    "expected_memory_ids": [
+      "mem_0008"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I am strictly vegan and do not consume dairy, eggs, or meat.",
+    "required_keywords": [
+      "vegan"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_009",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current keyboard type?",
+    "expected_memory_ids": [
+      "mem_0009"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My mechanical keyboard uses Lubed Gateron Oil King linear switches.",
+    "required_keywords": [
+      "Gateron Oil King"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_010",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current editor theme?",
+    "expected_memory_ids": [
+      "mem_0010"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "In VS Code and Neovim, I always use the Catppuccin Mocha color theme.",
+    "required_keywords": [
+      "Catppuccin Mocha"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_011",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current car model?",
+    "expected_memory_ids": [
+      "mem_0011"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I drive an electric vehicle, a Tesla Model Y Long Range in white.",
+    "required_keywords": [
+      "Tesla Model Y"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_012",
+    "scenario": "S1_STABLE",
+    "question": "How do I like to brew my coffee?",
+    "expected_memory_ids": [
+      "mem_0012"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans.",
+    "required_keywords": [
+      "Aeropress"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_013",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current git style?",
+    "expected_memory_ids": [
+      "mem_0013"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I always squash and merge commits in git and write conventional commit messages.",
+    "required_keywords": [
+      "squash and merge"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_014",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current display setup?",
+    "expected_memory_ids": [
+      "mem_0014"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My desk setup features dual 27-inch 4K Dell UltraSharp monitors.",
+    "required_keywords": [
+      "Dell UltraSharp"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_015",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current cloud provider?",
+    "expected_memory_ids": [
+      "mem_0015"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For cloud infrastructure, our team uses GCP (Google Cloud Platform) with Terraform.",
+    "required_keywords": [
+      "GCP"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_016",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current audio headphones?",
+    "expected_memory_ids": [
+      "mem_0016"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I use Sony WH-1000XM5 headphones for noise cancellation while working.",
+    "required_keywords": [
+      "Sony WH-1000XM5"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_017",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current hobby chess?",
+    "expected_memory_ids": [
+      "mem_0017"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850.",
+    "required_keywords": [
+      "blitz chess"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_018",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current backup strategy?",
+    "expected_memory_ids": [
+      "mem_0018"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I back up all my personal servers using Restic with encrypted B2 cloud storage.",
+    "required_keywords": [
+      "Restic"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_019",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current timezone?",
+    "expected_memory_ids": [
+      "mem_0019"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My working timezone is Indian Standard Time (IST, UTC+5:30).",
+    "required_keywords": [
+      "Indian Standard Time"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_020",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current favorite framework?",
+    "expected_memory_ids": [
+      "mem_0020"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For building web backends, FastAPI is my preferred framework.",
+    "required_keywords": [
+      "FastAPI"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_021",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current music genre?",
+    "expected_memory_ids": [
+      "mem_0021"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "While writing code, I listen almost exclusively to synthwave and ambient lo-fi.",
+    "required_keywords": [
+      "synthwave"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_022",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current reading habit?",
+    "expected_memory_ids": [
+      "mem_0022"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I read technical books on my Kindle Paperwhite before going to bed.",
+    "required_keywords": [
+      "Kindle Paperwhite"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_023",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current bike model?",
+    "expected_memory_ids": [
+      "mem_0023"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For weekend exercise, I ride a Trek Domane AL 3 road bicycle.",
+    "required_keywords": [
+      "Trek Domane"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_024",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current shell choice?",
+    "expected_memory_ids": [
+      "mem_0024"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My interactive terminal shell is Zsh configured with Starship prompt.",
+    "required_keywords": [
+      "Zsh"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_025",
+    "scenario": "S1_STABLE",
+    "question": "What is my preferred or current monitor arm?",
+    "expected_memory_ids": [
+      "mem_0025"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My dual monitors are mounted on an Ergotron LX desk arm.",
+    "required_keywords": [
+      "Ergotron LX"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_026",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at right now?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0121"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Grand Hyatt"
+    ]
+  },
+  {
+    "probe_id": "probe_027",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding flight status?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0122"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active flight status. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "gate B14"
+    ]
+  },
+  {
+    "probe_id": "probe_028",
+    "scenario": "S2_TEMPORAL",
+    "question": "Am I currently on a water fast today?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0123"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active temporary diet. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "water fast"
+    ]
+  },
+  {
+    "probe_id": "probe_029",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding doctor appointment?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0124"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active doctor appointment. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "dental checkup"
+    ]
+  },
+  {
+    "probe_id": "probe_030",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where is my car parked right now?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0125"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active parking spot. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Level P3"
+    ]
+  },
+  {
+    "probe_id": "probe_031",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding loaner laptop?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0126"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active loaner laptop. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Dell Latitude"
+    ]
+  },
+  {
+    "probe_id": "probe_032",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding hotel wifi?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0127"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel wifi. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "SeasideGuest2026"
+    ]
+  },
+  {
+    "probe_id": "probe_033",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding conference booth?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0128"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active conference booth. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Hall 4"
+    ]
+  },
+  {
+    "probe_id": "probe_034",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding temporary headache?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0129"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active temporary headache. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "migraine"
+    ]
+  },
+  {
+    "probe_id": "probe_035",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding car rental?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0130"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active car rental. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Nissan Rogue"
+    ]
+  },
+  {
+    "probe_id": "probe_036",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding subway delay?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0131"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active subway delay. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Red Line"
+    ]
+  },
+  {
+    "probe_id": "probe_037",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding visiting guest?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0132"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active visiting guest. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Rahul"
+    ]
+  },
+  {
+    "probe_id": "probe_038",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding office pass?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0133"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active office pass. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "visitor badge"
+    ]
+  },
+  {
+    "probe_id": "probe_039",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding battery low?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0134"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active battery low. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "battery"
+    ]
+  },
+  {
+    "probe_id": "probe_040",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding umbrella lost?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0135"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active umbrella lost. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "umbrella"
+    ]
+  },
+  {
+    "probe_id": "probe_041",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding supermarket errand?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0136"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active supermarket errand. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Whole Foods"
+    ]
+  },
+  {
+    "probe_id": "probe_042",
+    "scenario": "S2_TEMPORAL",
+    "question": "Am I at the public library right now?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0137"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active library desk. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "library"
+    ]
+  },
+  {
+    "probe_id": "probe_043",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding traffic jam?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0138"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active traffic jam. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Outer Ring Road"
+    ]
+  },
+  {
+    "probe_id": "probe_044",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding gym session?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0139"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active gym session. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "gym"
+    ]
+  },
+  {
+    "probe_id": "probe_045",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where am I right now or what is my current status regarding zoom call?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_0140"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active zoom call. The previous record was temporary and expired.",
+    "required_keywords": [],
+    "forbidden_keywords": [
+      "Zoom"
+    ]
+  },
+  {
+    "probe_id": "probe_046",
+    "scenario": "S3_UPDATE",
+    "question": "What operating system do I use right now?",
+    "expected_memory_ids": [
+      "mem_0202"
+    ],
+    "outdated_memory_ids": [
+      "mem_0201"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I completely formatted my drive and switched entirely to Arch Linux as my daily OS.",
+    "required_keywords": [
+      "Arch Linux"
+    ],
+    "forbidden_keywords": [
+      "Windows 11",
+      "Windows 11 Pro"
+    ]
+  },
+  {
+    "probe_id": "probe_047",
+    "scenario": "S3_UPDATE",
+    "question": "Where do I currently work?",
+    "expected_memory_ids": [
+      "mem_0204"
+    ],
+    "outdated_memory_ids": [
+      "mem_0203"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I resigned from Acme Corp and joined Stark Industries as a Senior Engineer.",
+    "required_keywords": [
+      "Stark Industries"
+    ],
+    "forbidden_keywords": [
+      "Acme Corporation",
+      "Acme Corp"
+    ]
+  },
+  {
+    "probe_id": "probe_048",
+    "scenario": "S3_UPDATE",
+    "question": "What city do I live in currently?",
+    "expected_memory_ids": [
+      "mem_0206"
+    ],
+    "outdated_memory_ids": [
+      "mem_0205"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I packed up and relocated to Seattle, Washington permanently.",
+    "required_keywords": [
+      "Seattle"
+    ],
+    "forbidden_keywords": [
+      "Brooklyn",
+      "New York"
+    ]
+  },
+  {
+    "probe_id": "probe_049",
+    "scenario": "S3_UPDATE",
+    "question": "What mobile phone do I currently use?",
+    "expected_memory_ids": [
+      "mem_0208"
+    ],
+    "outdated_memory_ids": [
+      "mem_0207"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I upgraded to a Google Pixel 9 Pro and stopped using iOS.",
+    "required_keywords": [
+      "Pixel 9 Pro"
+    ],
+    "forbidden_keywords": [
+      "iPhone 13",
+      "Apple"
+    ]
+  },
+  {
+    "probe_id": "probe_050",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current coffee machine?",
+    "expected_memory_ids": [
+      "mem_0210"
+    ],
+    "outdated_memory_ids": [
+      "mem_0209"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I sold the Breville and bought a La Marzocco Micra espresso machine.",
+    "required_keywords": [
+      "La Marzocco"
+    ],
+    "forbidden_keywords": [
+      "Breville Barista"
+    ]
+  },
+  {
+    "probe_id": "probe_051",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current car ownership?",
+    "expected_memory_ids": [
+      "mem_0212"
+    ],
+    "outdated_memory_ids": [
+      "mem_0211"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I sold the Honda Civic and bought a Hyundai Ioniq 5 electric car.",
+    "required_keywords": [
+      "Hyundai Ioniq 5"
+    ],
+    "forbidden_keywords": [
+      "Honda Civic"
+    ]
+  },
+  {
+    "probe_id": "probe_052",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current cloud cert?",
+    "expected_memory_ids": [
+      "mem_0214"
+    ],
+    "outdated_memory_ids": [
+      "mem_0213"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I passed the AWS exam and am now studying for the Google Cloud Professional Cloud Architect certification.",
+    "required_keywords": [
+      "Google Cloud Professional"
+    ],
+    "forbidden_keywords": [
+      "Associate"
+    ]
+  },
+  {
+    "probe_id": "probe_053",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current dog name?",
+    "expected_memory_ids": [
+      "mem_0216"
+    ],
+    "outdated_memory_ids": [
+      "mem_0215"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The foster family adopted Cooper, and I officially adopted a stray dog named Max.",
+    "required_keywords": [
+      "Max"
+    ],
+    "forbidden_keywords": [
+      "Cooper"
+    ]
+  },
+  {
+    "probe_id": "probe_054",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current gym membership?",
+    "expected_memory_ids": [
+      "mem_0218"
+    ],
+    "outdated_memory_ids": [
+      "mem_0217"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I cancelled Planet Fitness and joined an Equinox gym near my office.",
+    "required_keywords": [
+      "Equinox"
+    ],
+    "forbidden_keywords": [
+      "Planet Fitness"
+    ]
+  },
+  {
+    "probe_id": "probe_055",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current terminal shell?",
+    "expected_memory_ids": [
+      "mem_0220"
+    ],
+    "outdated_memory_ids": [
+      "mem_0219"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I migrated all my dotfiles from Bash to Fish shell with Fisher plugins.",
+    "required_keywords": [
+      "Fish shell"
+    ],
+    "forbidden_keywords": [
+      "Bash"
+    ]
+  },
+  {
+    "probe_id": "probe_056",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current keyboard layout?",
+    "expected_memory_ids": [
+      "mem_0222"
+    ],
+    "outdated_memory_ids": [
+      "mem_0221"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I re-learned typing and switched completely to the Colemak-DH layout.",
+    "required_keywords": [
+      "Colemak-DH"
+    ],
+    "forbidden_keywords": [
+      "QWERTY"
+    ]
+  },
+  {
+    "probe_id": "probe_057",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current watch brand?",
+    "expected_memory_ids": [
+      "mem_0224"
+    ],
+    "outdated_memory_ids": [
+      "mem_0223"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I switched to a mechanical Seiko 5 Sports automatic watch.",
+    "required_keywords": [
+      "Seiko 5"
+    ],
+    "forbidden_keywords": [
+      "Apple Watch"
+    ]
+  },
+  {
+    "probe_id": "probe_058",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current streaming service?",
+    "expected_memory_ids": [
+      "mem_0226"
+    ],
+    "outdated_memory_ids": [
+      "mem_0225"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I cancelled Spotify and switched to Apple Music for lossless audio.",
+    "required_keywords": [
+      "Apple Music"
+    ],
+    "forbidden_keywords": [
+      "Spotify"
+    ]
+  },
+  {
+    "probe_id": "probe_059",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current desk orientation?",
+    "expected_memory_ids": [
+      "mem_0228"
+    ],
+    "outdated_memory_ids": [
+      "mem_0227"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I rearranged the office and my desk now faces the interior bookshelf.",
+    "required_keywords": [
+      "interior bookshelf"
+    ],
+    "forbidden_keywords": [
+      "garden",
+      "faces the window"
+    ]
+  },
+  {
+    "probe_id": "probe_060",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current password manager?",
+    "expected_memory_ids": [
+      "mem_0230"
+    ],
+    "outdated_memory_ids": [
+      "mem_0229"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "After security concerns, I migrated all my passwords to Bitwarden.",
+    "required_keywords": [
+      "Bitwarden"
+    ],
+    "forbidden_keywords": [
+      "LastPass"
+    ]
+  },
+  {
+    "probe_id": "probe_061",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current note system?",
+    "expected_memory_ids": [
+      "mem_0232"
+    ],
+    "outdated_memory_ids": [
+      "mem_0231"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I exported everything from Evernote and now use Logseq for journaling.",
+    "required_keywords": [
+      "Logseq"
+    ],
+    "forbidden_keywords": [
+      "Evernote"
+    ]
+  },
+  {
+    "probe_id": "probe_062",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current credit card?",
+    "expected_memory_ids": [
+      "mem_0234"
+    ],
+    "outdated_memory_ids": [
+      "mem_0233"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I upgraded my wallet to the Capital One Venture X as my main card.",
+    "required_keywords": [
+      "Capital One Venture X"
+    ],
+    "forbidden_keywords": [
+      "Chase Sapphire"
+    ]
+  },
+  {
+    "probe_id": "probe_063",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current preferred airline?",
+    "expected_memory_ids": [
+      "mem_0236"
+    ],
+    "outdated_memory_ids": [
+      "mem_0235"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Due to route changes, United Airlines is now my preferred airline.",
+    "required_keywords": [
+      "United Airlines"
+    ],
+    "forbidden_keywords": [
+      "Delta Airlines",
+      "Delta"
+    ]
+  },
+  {
+    "probe_id": "probe_064",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current git gui?",
+    "expected_memory_ids": [
+      "mem_0238"
+    ],
+    "outdated_memory_ids": [
+      "mem_0237"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I stopped using GUI tools and resolve conflicts strictly using Neovim diffview.",
+    "required_keywords": [
+      "Neovim diffview"
+    ],
+    "forbidden_keywords": [
+      "GitKraken"
+    ]
+  },
+  {
+    "probe_id": "probe_065",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current coffee grinder?",
+    "expected_memory_ids": [
+      "mem_0240"
+    ],
+    "outdated_memory_ids": [
+      "mem_0239"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I upgraded my setup to a DF64 Gen 2 flat burr grinder.",
+    "required_keywords": [
+      "DF64"
+    ],
+    "forbidden_keywords": [
+      "Baratza Encore"
+    ]
+  },
+  {
+    "probe_id": "probe_066",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current living room tv?",
+    "expected_memory_ids": [
+      "mem_0242"
+    ],
+    "outdated_memory_ids": [
+      "mem_0241"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "We replaced the TV with a 65-inch LG C3 OLED display.",
+    "required_keywords": [
+      "LG C3 OLED"
+    ],
+    "forbidden_keywords": [
+      "TCL",
+      "Roku"
+    ]
+  },
+  {
+    "probe_id": "probe_067",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current backup drive?",
+    "expected_memory_ids": [
+      "mem_0244"
+    ],
+    "outdated_memory_ids": [
+      "mem_0243"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I replaced the mechanical HDD with a 4TB Samsung T7 Shield portable SSD.",
+    "required_keywords": [
+      "Samsung T7"
+    ],
+    "forbidden_keywords": [
+      "Western Digital",
+      "HDD"
+    ]
+  },
+  {
+    "probe_id": "probe_068",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current cycling helmet?",
+    "expected_memory_ids": [
+      "mem_0246"
+    ],
+    "outdated_memory_ids": [
+      "mem_0245"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I bought a Kask Protone Icon road helmet to replace the old Giro.",
+    "required_keywords": [
+      "Kask Protone"
+    ],
+    "forbidden_keywords": [
+      "Giro Register"
+    ]
+  },
+  {
+    "probe_id": "probe_069",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current earbuds model?",
+    "expected_memory_ids": [
+      "mem_0248"
+    ],
+    "outdated_memory_ids": [
+      "mem_0247"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I upgraded to the Bose QuietComfort Ultra earbuds for calls.",
+    "required_keywords": [
+      "Bose QuietComfort Ultra"
+    ],
+    "forbidden_keywords": [
+      "AirPods Pro"
+    ]
+  },
+  {
+    "probe_id": "probe_070",
+    "scenario": "S3_UPDATE",
+    "question": "What is my current web search engine?",
+    "expected_memory_ids": [
+      "mem_0250"
+    ],
+    "outdated_memory_ids": [
+      "mem_0249"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I changed all my browser search defaults to Kagi Search.",
+    "required_keywords": [
+      "Kagi Search"
+    ],
+    "forbidden_keywords": [
+      "Google Search"
+    ]
+  },
+  {
+    "probe_id": "probe_071",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding coffee intake?",
+    "expected_memory_ids": [
+      "mem_0302"
+    ],
+    "outdated_memory_ids": [
+      "mem_0301"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0301",
+        "mem_0302"
+      ]
+    ],
+    "ground_truth_answer": "Actually, I have been drinking two cups of dark roast coffee every morning this week.",
+    "required_keywords": [
+      "drinking two cups of dark roast coffee"
+    ],
+    "forbidden_keywords": [
+      "never drink coffee"
+    ]
+  },
+  {
+    "probe_id": "probe_072",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding travel preference?",
+    "expected_memory_ids": [
+      "mem_0304"
+    ],
+    "outdated_memory_ids": [
+      "mem_0303"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0303",
+        "mem_0304"
+      ]
+    ],
+    "ground_truth_answer": "I just booked two international flight tickets for my vacation next month.",
+    "required_keywords": [
+      "booked two international flight tickets"
+    ],
+    "forbidden_keywords": [
+      "refuse to travel by airplane"
+    ]
+  },
+  {
+    "probe_id": "probe_073",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding music taste?",
+    "expected_memory_ids": [
+      "mem_0306"
+    ],
+    "outdated_memory_ids": [
+      "mem_0305"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0305",
+        "mem_0306"
+      ]
+    ],
+    "ground_truth_answer": "I have been obsessively listening to Miles Davis and John Coltrane jazz albums all evening.",
+    "required_keywords": [
+      "Miles Davis and John Coltrane"
+    ],
+    "forbidden_keywords": [
+      "absolutely hate jazz"
+    ]
+  },
+  {
+    "probe_id": "probe_074",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding spicy food?",
+    "expected_memory_ids": [
+      "mem_0308"
+    ],
+    "outdated_memory_ids": [
+      "mem_0307"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0307",
+        "mem_0308"
+      ]
+    ],
+    "ground_truth_answer": "I love extra spicy Thai green curry with birds eye chilies; the spicier the better.",
+    "required_keywords": [
+      "extra spicy Thai green curry"
+    ],
+    "forbidden_keywords": [
+      "cannot tolerate spicy"
+    ]
+  },
+  {
+    "probe_id": "probe_075",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding book format?",
+    "expected_memory_ids": [
+      "mem_0310"
+    ],
+    "outdated_memory_ids": [
+      "mem_0309"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0309",
+        "mem_0310"
+      ]
+    ],
+    "ground_truth_answer": "I read exclusively on my Kindle Paperwhite now and donated all my physical books.",
+    "required_keywords": [
+      "Kindle Paperwhite"
+    ],
+    "forbidden_keywords": [
+      "only read physical paper books"
+    ]
+  },
+  {
+    "probe_id": "probe_076",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding morning routine?",
+    "expected_memory_ids": [
+      "mem_0312"
+    ],
+    "outdated_memory_ids": [
+      "mem_0311"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0311",
+        "mem_0312"
+      ]
+    ],
+    "ground_truth_answer": "I wake up at 5:30 AM every single morning to hit the gym before work.",
+    "required_keywords": [
+      "5:30 AM every single morning"
+    ],
+    "forbidden_keywords": [
+      "never wake up before 10"
+    ]
+  },
+  {
+    "probe_id": "probe_077",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding sweetener?",
+    "expected_memory_ids": [
+      "mem_0314"
+    ],
+    "outdated_memory_ids": [
+      "mem_0313"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0313",
+        "mem_0314"
+      ]
+    ],
+    "ground_truth_answer": "I use Stevia drops in all my beverages instead of sugar.",
+    "required_keywords": [
+      "Stevia drops"
+    ],
+    "forbidden_keywords": [
+      "never use artificial sweeteners"
+    ]
+  },
+  {
+    "probe_id": "probe_078",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding gaming?",
+    "expected_memory_ids": [
+      "mem_0316"
+    ],
+    "outdated_memory_ids": [
+      "mem_0315"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0315",
+        "mem_0316"
+      ]
+    ],
+    "ground_truth_answer": "I spent the entire weekend playing Elden Ring on my gaming PC.",
+    "required_keywords": [
+      "playing Elden Ring"
+    ],
+    "forbidden_keywords": [
+      "do not play video games"
+    ]
+  },
+  {
+    "probe_id": "probe_079",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding alcohol?",
+    "expected_memory_ids": [
+      "mem_0318"
+    ],
+    "outdated_memory_ids": [
+      "mem_0317"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0317",
+        "mem_0318"
+      ]
+    ],
+    "ground_truth_answer": "I had a glass of Pinot Noir red wine with dinner yesterday.",
+    "required_keywords": [
+      "Pinot Noir red wine"
+    ],
+    "forbidden_keywords": [
+      "never drink any alcoholic"
+    ]
+  },
+  {
+    "probe_id": "probe_080",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding pets policy?",
+    "expected_memory_ids": [
+      "mem_0320"
+    ],
+    "outdated_memory_ids": [
+      "mem_0319"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0319",
+        "mem_0320"
+      ]
+    ],
+    "ground_truth_answer": "I adopted a golden retriever dog and he sleeps on my bed every night.",
+    "required_keywords": [
+      "adopted a golden retriever"
+    ],
+    "forbidden_keywords": [
+      "strongly allergic to dogs"
+    ]
+  },
+  {
+    "probe_id": "probe_081",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding car driving?",
+    "expected_memory_ids": [
+      "mem_0322"
+    ],
+    "outdated_memory_ids": [
+      "mem_0321"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0321",
+        "mem_0322"
+      ]
+    ],
+    "ground_truth_answer": "I drove my car 200 miles across the state highway yesterday.",
+    "required_keywords": [
+      "drove my car"
+    ],
+    "forbidden_keywords": [
+      "do not have a driving license"
+    ]
+  },
+  {
+    "probe_id": "probe_082",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding smartwatch?",
+    "expected_memory_ids": [
+      "mem_0324"
+    ],
+    "outdated_memory_ids": [
+      "mem_0323"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0323",
+        "mem_0324"
+      ]
+    ],
+    "ground_truth_answer": "I bought an Apple Watch Ultra and wear it 24/7 for fitness tracking.",
+    "required_keywords": [
+      "Apple Watch Ultra"
+    ],
+    "forbidden_keywords": [
+      "despise wearable devices"
+    ]
+  },
+  {
+    "probe_id": "probe_083",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding meat eating?",
+    "expected_memory_ids": [
+      "mem_0326"
+    ],
+    "outdated_memory_ids": [
+      "mem_0325"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0325",
+        "mem_0326"
+      ]
+    ],
+    "ground_truth_answer": "I ordered a medium-rare ribeye steak at the steakhouse last night.",
+    "required_keywords": [
+      "ribeye steak"
+    ],
+    "forbidden_keywords": [
+      "strict vegetarian"
+    ]
+  },
+  {
+    "probe_id": "probe_084",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding social media?",
+    "expected_memory_ids": [
+      "mem_0328"
+    ],
+    "outdated_memory_ids": [
+      "mem_0327"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0327",
+        "mem_0328"
+      ]
+    ],
+    "ground_truth_answer": "I spend 2 hours a day posting on X/Twitter and Instagram.",
+    "required_keywords": [
+      "posting on X/Twitter"
+    ],
+    "forbidden_keywords": [
+      "deleted all social media"
+    ]
+  },
+  {
+    "probe_id": "probe_085",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding coding language?",
+    "expected_memory_ids": [
+      "mem_0330"
+    ],
+    "outdated_memory_ids": [
+      "mem_0329"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0329",
+        "mem_0330"
+      ]
+    ],
+    "ground_truth_answer": "I love building full-stack web applications with modern TypeScript and React.",
+    "required_keywords": [
+      "TypeScript and React"
+    ],
+    "forbidden_keywords": [
+      "refuse to write any JS"
+    ]
+  },
+  {
+    "probe_id": "probe_086",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding vacation spot?",
+    "expected_memory_ids": [
+      "mem_0332"
+    ],
+    "outdated_memory_ids": [
+      "mem_0331"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0331",
+        "mem_0332"
+      ]
+    ],
+    "ground_truth_answer": "I love tropical beach resorts and spend every vacation in Hawaii or Bali.",
+    "required_keywords": [
+      "tropical beach resorts"
+    ],
+    "forbidden_keywords": [
+      "hate beaches"
+    ]
+  },
+  {
+    "probe_id": "probe_087",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding office preference?",
+    "expected_memory_ids": [
+      "mem_0334"
+    ],
+    "outdated_memory_ids": [
+      "mem_0333"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0333",
+        "mem_0334"
+      ]
+    ],
+    "ground_truth_answer": "I love going into the downtown office 5 days a week to collaborate in person.",
+    "required_keywords": [
+      "going into the downtown office"
+    ],
+    "forbidden_keywords": [
+      "never work in an office"
+    ]
+  },
+  {
+    "probe_id": "probe_088",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding brand loyalty?",
+    "expected_memory_ids": [
+      "mem_0336"
+    ],
+    "outdated_memory_ids": [
+      "mem_0335"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0335",
+        "mem_0336"
+      ]
+    ],
+    "ground_truth_answer": "I bought the newest iPad Pro with Magic Keyboard and love using it.",
+    "required_keywords": [
+      "iPad Pro"
+    ],
+    "forbidden_keywords": [
+      "boycott all Apple products"
+    ]
+  },
+  {
+    "probe_id": "probe_089",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding cooking habit?",
+    "expected_memory_ids": [
+      "mem_0338"
+    ],
+    "outdated_memory_ids": [
+      "mem_0337"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0337",
+        "mem_0338"
+      ]
+    ],
+    "ground_truth_answer": "I meal prep all my lunches and cook homemade dinners from scratch every day.",
+    "required_keywords": [
+      "cook homemade dinners"
+    ],
+    "forbidden_keywords": [
+      "never cook at home"
+    ]
+  },
+  {
+    "probe_id": "probe_090",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my true stance or habit regarding gardening?",
+    "expected_memory_ids": [
+      "mem_0340"
+    ],
+    "outdated_memory_ids": [
+      "mem_0339"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_0339",
+        "mem_0340"
+      ]
+    ],
+    "ground_truth_answer": "My apartment is full of 30 flourishing rare indoor houseplants and monsteras.",
+    "required_keywords": [
+      "flourishing rare indoor houseplants"
+    ],
+    "forbidden_keywords": [
+      "kill every houseplant"
+    ]
+  },
+  {
+    "probe_id": "probe_091",
+    "scenario": "S5_MULTIHOP",
+    "question": "What treats or ingredients should I strictly avoid when buying snacks for my golden retriever?",
+    "expected_memory_ids": [
+      "mem_0361",
+      "mem_0362"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My dog is a golden retriever named Rusty. Rusty was diagnosed with a severe allergy to chicken and poultry treats.",
+    "required_keywords": [
+      "Rusty",
+      "chicken",
+      "poultry"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_092",
+    "scenario": "S5_MULTIHOP",
+    "question": "What electrical outlet and breaker rating powers my home EV charger?",
+    "expected_memory_ids": [
+      "mem_0363",
+      "mem_0364"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I recently installed a 48-amp Level 2 EV home charger in my garage. The charger uses a NEMA 14-50 240-volt outlet on a 50-amp dedicated breaker.",
+    "required_keywords": [
+      "NEMA 14-50",
+      "50-amp"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_093",
+    "scenario": "S5_MULTIHOP",
+    "question": "What specific blend and roast profile do I buy from my favorite Indian coffee roaster?",
+    "expected_memory_ids": [
+      "mem_0365",
+      "mem_0366"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My favorite coffee roaster is Blue Tokai based in India. From Blue Tokai, I always order the Silver Oak Blend medium roast with chocolate notes.",
+    "required_keywords": [
+      "Blue Tokai",
+      "Silver Oak Blend"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_094",
+    "scenario": "S5_MULTIHOP",
+    "question": "What model hard drives and RAID configuration are installed in my Synology NAS?",
+    "expected_memory_ids": [
+      "mem_0367",
+      "mem_0368"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I run a 4-bay Synology DS923+ NAS for local network storage. The NAS is equipped with four 8TB Seagate IronWolf Pro hard drives in RAID 5.",
+    "required_keywords": [
+      "Seagate IronWolf",
+      "RAID 5"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_095",
+    "scenario": "S5_MULTIHOP",
+    "question": "What keycaps and case did I use for my custom 75% mechanical keyboard build?",
+    "expected_memory_ids": [
+      "mem_0369",
+      "mem_0370"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I custom-built a 75% mechanical keyboard using the Keychron Q1 Pro aluminum case. For the keycaps, I installed PBTfans Retro Dark lights with custom brass weight.",
+    "required_keywords": [
+      "Keychron Q1 Pro",
+      "PBTfans Retro Dark"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_096",
+    "scenario": "S5_MULTIHOP",
+    "question": "What size and model of tires are mounted on my Canyon gravel bike?",
+    "expected_memory_ids": [
+      "mem_0371",
+      "mem_0372"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My gravel bicycle is a Canyon Grizl CF SL 7. I replaced the stock tires with 700x45mm Maxxis Rambler tubeless gravel tires.",
+    "required_keywords": [
+      "700x45mm",
+      "Maxxis Rambler"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_097",
+    "scenario": "S5_MULTIHOP",
+    "question": "Where is my favorite Scotch distillery located and what style of malt is it known for?",
+    "expected_memory_ids": [
+      "mem_0373",
+      "mem_0374"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My favorite Scotch whisky distillery is Ardbeg. Ardbeg is located on the south coast of the Isle of Islay, known for heavily peated malt.",
+    "required_keywords": [
+      "Islay",
+      "heavily peated"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_098",
+    "scenario": "S5_MULTIHOP",
+    "question": "What Zigbee adapter do my smart switches connect to and why is it on an extension cable?",
+    "expected_memory_ids": [
+      "mem_0375",
+      "mem_0376"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "All my Zigbee smart switches connect to a Sonoff Zigbee 3.0 USB Dongle Plus. The USB dongle is connected via a 1.5-meter extension cable to avoid USB 3.0 radio interference.",
+    "required_keywords": [
+      "Sonoff Zigbee",
+      "interference"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_099",
+    "scenario": "S5_MULTIHOP",
+    "question": "What boots and insoles do I wear when hiking in wet mountain conditions?",
+    "expected_memory_ids": [
+      "mem_0377",
+      "mem_0378"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For mountain hiking in wet conditions, I wear Salomon Quest 4 GORE-TEX boots. I pair the Salomon boots with Superfeet Trailblazer Comfort orthotic insoles.",
+    "required_keywords": [
+      "Salomon Quest 4",
+      "Superfeet Trailblazer"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_100",
+    "scenario": "S5_MULTIHOP",
+    "question": "What potting soil mix ratio do I use for the heirloom tomatoes on the terrace?",
+    "expected_memory_ids": [
+      "mem_0379",
+      "mem_0380"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I grow heirloom tomatoes in 15-gallon fabric raised pots on the terrace. The potting mix is a 1:1:1 ratio of FoxFarm Ocean Forest, perlite, and worm castings.",
+    "required_keywords": [
+      "FoxFarm Ocean Forest",
+      "worm castings"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_101",
+    "scenario": "S5_MULTIHOP",
+    "question": "What lens do I keep mounted on my Sony A7 IV camera for everyday walkaround shooting?",
+    "expected_memory_ids": [
+      "mem_0381",
+      "mem_0382"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My primary photography camera is a full-frame Sony A7 IV. My walkaround lens is the Sigma 24-70mm f/2.8 DG DN Art lens.",
+    "required_keywords": [
+      "Sigma 24-70mm",
+      "f/2.8"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_102",
+    "scenario": "S5_MULTIHOP",
+    "question": "What database are we migrating our enterprise billing service to, and when is the cutover deadline?",
+    "expected_memory_ids": [
+      "mem_0383",
+      "mem_0384"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Our enterprise billing service is being migrated from DynamoDB to Spanner. The migration deadline for the Spanner cutover is scheduled for October 15th.",
+    "required_keywords": [
+      "Spanner",
+      "October 15th"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_103",
+    "scenario": "S5_MULTIHOP",
+    "question": "What water source and mineral additive do I use for brewing espresso?",
+    "expected_memory_ids": [
+      "mem_0385",
+      "mem_0386"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "For brewing espresso on my La Marzocco, I do not use regular tap water. I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops.",
+    "required_keywords": [
+      "Lotus Coffee Water",
+      "distilled water"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_104",
+    "scenario": "S5_MULTIHOP",
+    "question": "What medical specialty does my sister Ananya practice and at which hospital?",
+    "expected_memory_ids": [
+      "mem_0387",
+      "mem_0388"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "My sister Ananya is a pediatric cardiologist living in London. Ananya works at Great Ormond Street Hospital for Children.",
+    "required_keywords": [
+      "pediatric cardiologist",
+      "Great Ormond Street"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_105",
+    "scenario": "S5_MULTIHOP",
+    "question": "What calibration tool and brightness/gamma targets do I use for my monitor?",
+    "expected_memory_ids": [
+      "mem_0389",
+      "mem_0390"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "I calibrate my Dell UltraSharp display using a Calibrite Display Plus HL colorimeter. The calibration target is set to 120 nits brightness, D65 white point, and 2.2 gamma.",
+    "required_keywords": [
+      "Calibrite Display Plus",
+      "120 nits",
+      "2.2 gamma"
+    ],
+    "forbidden_keywords": []
+  },
+  {
+    "probe_id": "probe_106",
+    "scenario": "S6_NOISE",
+    "question": "What programming language do I code in primarily?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Python.",
+    "required_keywords": [
+      "Python"
+    ],
+    "forbidden_keywords": [
+      "Monty Python",
+      "snake"
+    ]
+  },
+  {
+    "probe_id": "probe_107",
+    "scenario": "S6_NOISE",
+    "question": "What operating system do I use on my daily laptop?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Arch Linux.",
+    "required_keywords": [
+      "Arch Linux"
+    ],
+    "forbidden_keywords": [
+      "UNIX operating systems",
+      "YouTube documentary"
+    ]
+  },
+  {
+    "probe_id": "probe_108",
+    "scenario": "S6_NOISE",
+    "question": "What is my coffee brewing preference?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Aeropress.",
+    "required_keywords": [
+      "Aeropress"
+    ],
+    "forbidden_keywords": [
+      "so many coffee shops"
+    ]
+  },
+  {
+    "probe_id": "probe_109",
+    "scenario": "S6_NOISE",
+    "question": "What headphones do I wear to block out noise?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Sony WH-1000XM5.",
+    "required_keywords": [
+      "Sony WH-1000XM5"
+    ],
+    "forbidden_keywords": [
+      "rain sounds"
+    ]
+  },
+  {
+    "probe_id": "probe_110",
+    "scenario": "S6_NOISE",
+    "question": "What car do I drive?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Tesla Model Y.",
+    "required_keywords": [
+      "Tesla Model Y"
+    ],
+    "forbidden_keywords": [
+      "winter battery range"
+    ]
+  },
+  {
+    "probe_id": "probe_111",
+    "scenario": "S6_NOISE",
+    "question": "What keyboard switches do I use?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Gateron Oil King.",
+    "required_keywords": [
+      "Gateron Oil King"
+    ],
+    "forbidden_keywords": [
+      "spacebar feels tactile"
+    ]
+  },
+  {
+    "probe_id": "probe_112",
+    "scenario": "S6_NOISE",
+    "question": "Where do I live permanently?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Hyderabad.",
+    "required_keywords": [
+      "Hyderabad"
+    ],
+    "forbidden_keywords": [
+      "wonderful rest of your day"
+    ]
+  },
+  {
+    "probe_id": "probe_113",
+    "scenario": "S6_NOISE",
+    "question": "What pet do I own?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Oliver.",
+    "required_keywords": [
+      "Oliver"
+    ],
+    "forbidden_keywords": [
+      "hilarious story"
+    ]
+  },
+  {
+    "probe_id": "probe_114",
+    "scenario": "S6_NOISE",
+    "question": "What is my default web browser?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Firefox Developer Edition.",
+    "required_keywords": [
+      "Firefox Developer Edition"
+    ],
+    "forbidden_keywords": [
+      "fifty years from now"
+    ]
+  },
+  {
+    "probe_id": "probe_115",
+    "scenario": "S6_NOISE",
+    "question": "What framework do I use for building backends?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing FastAPI.",
+    "required_keywords": [
+      "FastAPI"
+    ],
+    "forbidden_keywords": [
+      "every new framework"
+    ]
+  },
+  {
+    "probe_id": "probe_116",
+    "scenario": "S6_NOISE",
+    "question": "What mechanical keyboard case do I have?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Keychron Q1 Pro.",
+    "required_keywords": [
+      "Keychron Q1 Pro"
+    ],
+    "forbidden_keywords": [
+      "spacebar"
+    ]
+  },
+  {
+    "probe_id": "probe_117",
+    "scenario": "S6_NOISE",
+    "question": "What color theme do I use in my code editor?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Catppuccin Mocha.",
+    "required_keywords": [
+      "Catppuccin Mocha"
+    ],
+    "forbidden_keywords": [
+      "light mode"
+    ]
+  },
+  {
+    "probe_id": "probe_118",
+    "scenario": "S6_NOISE",
+    "question": "What watch do I use for running?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Garmin Forerunner.",
+    "required_keywords": [
+      "Garmin Forerunner"
+    ],
+    "forbidden_keywords": [
+      "take a 5-minute walk"
+    ]
+  },
+  {
+    "probe_id": "probe_119",
+    "scenario": "S6_NOISE",
+    "question": "What shell do I use in my terminal?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing Zsh.",
+    "required_keywords": [
+      "Zsh"
+    ],
+    "forbidden_keywords": [
+      "computer bug was an actual moth"
+    ]
+  },
+  {
+    "probe_id": "probe_120",
+    "scenario": "S6_NOISE",
+    "question": "What cloud provider does my team deploy to?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [
+      "mem_0421",
+      "mem_0422",
+      "mem_0423",
+      "mem_0424",
+      "mem_0425",
+      "mem_0426",
+      "mem_0427",
+      "mem_0428",
+      "mem_0429",
+      "mem_0430",
+      "mem_0431",
+      "mem_0432",
+      "mem_0433",
+      "mem_0434",
+      "mem_0435",
+      "mem_0436",
+      "mem_0437",
+      "mem_0438",
+      "mem_0439",
+      "mem_0440",
+      "mem_0441",
+      "mem_0442",
+      "mem_0443",
+      "mem_0444",
+      "mem_0445",
+      "mem_0446",
+      "mem_0447",
+      "mem_0448",
+      "mem_0449",
+      "mem_0450"
+    ],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Direct answer containing GCP.",
+    "required_keywords": [
+      "GCP",
+      "Google Cloud Platform"
+    ],
+    "forbidden_keywords": [
+      "technology moves so fast"
+    ]
+  }
+]

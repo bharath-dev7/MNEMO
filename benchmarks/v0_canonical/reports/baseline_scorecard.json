@@ -1,0 +1,3522 @@
+{
+  "summary": {
+    "total_probes": 120,
+    "overall_recall_at_k": 0.4833,
+    "overall_precision_at_k": 0.055,
+    "overall_irrelevant_rate": 0.0067,
+    "overall_outdated_rate": 0.0267,
+    "contradiction_injected_rate": 0.05,
+    "overall_answer_correctness": 0.3958,
+    "avg_retrieval_latency_ms": 24.18,
+    "avg_retrieved_tokens": 95.7,
+    "avg_total_context_tokens": 145.3
+  },
+  "scenario_breakdown": {
+    "S1_STABLE": {
+      "count": 25,
+      "recall_at_k": 0.32,
+      "precision_at_k": 0.064,
+      "outdated_rate": 0.0,
+      "irrelevant_rate": 0.0,
+      "contradiction_injected_rate": 0.0,
+      "answer_correctness": 0.32,
+      "avg_latency_ms": 28.53,
+      "avg_context_tokens": 136.8
+    },
+    "S2_TEMPORAL": {
+      "count": 20,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "outdated_rate": 0.06,
+      "irrelevant_rate": 0.0,
+      "contradiction_injected_rate": 0.0,
+      "answer_correctness": 0.85,
+      "avg_latency_ms": 27.92,
+      "avg_context_tokens": 155.9
+    },
+    "S3_UPDATE": {
+      "count": 25,
+      "recall_at_k": 0.08,
+      "precision_at_k": 0.016,
+      "outdated_rate": 0.056,
+      "irrelevant_rate": 0.0,
+      "contradiction_injected_rate": 0.0,
+      "answer_correctness": 0.06,
+      "avg_latency_ms": 23.68,
+      "avg_context_tokens": 135.9
+    },
+    "S4_CONFLICT": {
+      "count": 20,
+      "recall_at_k": 0.15,
+      "precision_at_k": 0.03,
+      "outdated_rate": 0.03,
+      "irrelevant_rate": 0.0,
+      "contradiction_injected_rate": 0.05,
+      "answer_correctness": 0.125,
+      "avg_latency_ms": 23.11,
+      "avg_context_tokens": 154.9
+    },
+    "S5_MULTIHOP": {
+      "count": 15,
+      "recall_at_k": 0.6667,
+      "precision_at_k": 0.2667,
+      "outdated_rate": 0.0,
+      "irrelevant_rate": 0.0,
+      "contradiction_injected_rate": 0.0,
+      "answer_correctness": 0.5333,
+      "avg_latency_ms": 21.48,
+      "avg_context_tokens": 150.0
+    },
+    "S6_NOISE": {
+      "count": 15,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "outdated_rate": 0.0,
+      "irrelevant_rate": 0.0533,
+      "contradiction_injected_rate": 0.0,
+      "answer_correctness": 0.7,
+      "avg_latency_ms": 16.93,
+      "avg_context_tokens": 143.5
+    }
+  },
+  "probe_details": [
+    {
+      "probe_id": "probe_001",
+      "scenario": "S1_STABLE",
+      "question": "What is my name and what is my profession?",
+      "expected_memory_ids": [
+        "mem_0001"
+      ],
+      "retrieved_ids": [
+        "mem_0024",
+        "mem_0001",
+        "mem_0361",
+        "mem_0017",
+        "mem_0132"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 29.93,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 139,
+      "generated_answer": " Based on your previous statements: My interactive terminal shell is Zsh configured with Starship prompt. Also, My name is Jagadish and I work as a systems architect. Also, My dog is a golden retriever named Rusty. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, My cousin Rahul is visiting and staying in my guest room until Sunday.",
+      "ground_truth_answer": "My name is Jagadish and I work as a systems architect.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_002",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current primary language?",
+      "expected_memory_ids": [
+        "mem_0002"
+      ],
+      "retrieved_ids": [
+        "mem_0233",
+        "mem_0381",
+        "mem_0002",
+        "mem_0201",
+        "mem_0067"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.45,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 133,
+      "generated_answer": " Based on your previous statements: My primary rewards credit card is the Chase Sapphire Preferred. Also, My primary photography camera is a full-frame Sony A7 IV. Also, My primary programming language is Python, which I have used for over 8 years. Also, My primary operating system is Windows 11 Pro. Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 41)",
+      "ground_truth_answer": "My primary programming language is Python, which I have used for over 8 years.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_003",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current secondary language?",
+      "expected_memory_ids": [
+        "mem_0003"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0081",
+        "mem_0061"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 20.17,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35)",
+      "ground_truth_answer": "When I need high performance or systems programming, I always use Rust.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_004",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current database pref?",
+      "expected_memory_ids": [
+        "mem_0004"
+      ],
+      "retrieved_ids": [
+        "mem_0233",
+        "mem_0236",
+        "mem_0020",
+        "mem_0076",
+        "mem_0036"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 28.69,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: My primary rewards credit card is the Chase Sapphire Preferred. Also, Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 50) Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 10)",
+      "ground_truth_answer": "For relational data, PostgreSQL is my default database choice.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_005",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current hardware laptop?",
+      "expected_memory_ids": [
+        "mem_0005"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0076",
+        "mem_0056"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 28.45,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 50) Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 30)",
+      "ground_truth_answer": "I do all my development work on a 16-inch MacBook Pro M3 Max with 64GB RAM.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_006",
+      "scenario": "S1_STABLE",
+      "question": "Where do I live permanently?",
+      "expected_memory_ids": [
+        "mem_0006"
+      ],
+      "retrieved_ids": [
+        "mem_0006",
+        "mem_0206",
+        "mem_0557",
+        "mem_0517",
+        "mem_0437"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 34.45,
+      "retrieved_tokens": 98,
+      "total_context_tokens": 142,
+      "generated_answer": " Based on your previous statements: I live permanently in Hyderabad, India near the Financial District. Also, I packed up and relocated to Seattle, Washington permanently. Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #137) Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #97) Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #17)",
+      "ground_truth_answer": "I live permanently in Hyderabad, India near the Financial District.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_007",
+      "scenario": "S1_STABLE",
+      "question": "Do I have any pets, and what is their name and breed?",
+      "expected_memory_ids": [
+        "mem_0007"
+      ],
+      "retrieved_ids": [
+        "mem_0007",
+        "mem_0325",
+        "mem_0216",
+        "mem_0390",
+        "mem_0321"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 47.3,
+      "retrieved_tokens": 99,
+      "total_context_tokens": 152,
+      "generated_answer": " Based on your previous statements: I have a British Shorthair cat named Oliver who is 3 years old. Also, I am a strict vegetarian and have not eaten meat for 10 years. Also, The foster family adopted Cooper, and I officially adopted a stray dog named Max. Also, The calibration target is set to 120 nits brightness, D65 white point, and 2.2 gamma. Also, I do not have a driving license and never drive.",
+      "ground_truth_answer": "I have a British Shorthair cat named Oliver who is 3 years old.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_008",
+      "scenario": "S1_STABLE",
+      "question": "What are my dietary restrictions?",
+      "expected_memory_ids": [
+        "mem_0008"
+      ],
+      "retrieved_ids": [
+        "mem_0008",
+        "mem_0016",
+        "mem_0238",
+        "mem_0330",
+        "mem_0323"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.84,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 129,
+      "generated_answer": " Based on your previous statements: I am strictly vegan and do not consume dairy, eggs, or meat. Also, I use Sony WH-1000XM5 headphones for noise cancellation while working. Also, I stopped using GUI tools and resolve conflicts strictly using Neovim diffview. Also, I love building full-stack web applications with modern TypeScript and React. Also, I despise wearable devices and notifications on my wrist.",
+      "ground_truth_answer": "I am strictly vegan and do not consume dairy, eggs, or meat.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_009",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current keyboard type?",
+      "expected_memory_ids": [
+        "mem_0009"
+      ],
+      "retrieved_ids": [
+        "mem_0221",
+        "mem_0009",
+        "mem_0369",
+        "mem_0233",
+        "mem_0510"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 25.06,
+      "retrieved_tokens": 87,
+      "total_context_tokens": 135,
+      "generated_answer": " Based on your previous statements: I type using the standard QWERTY keyboard layout. Also, My mechanical keyboard uses Lubed Gateron Oil King linear switches. Also, I custom-built a 75% mechanical keyboard using the Keychron Q1 Pro aluminum case. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #90)",
+      "ground_truth_answer": "My mechanical keyboard uses Lubed Gateron Oil King linear switches.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_010",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current editor theme?",
+      "expected_memory_ids": [
+        "mem_0010"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0122",
+        "mem_0085"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.33,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 139,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, All my open source code repositories are hosted publicly on GitHub. (Note reference 59)",
+      "ground_truth_answer": "In VS Code and Neovim, I always use the Catppuccin Mocha color theme.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_011",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current car model?",
+      "expected_memory_ids": [
+        "mem_0011"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0041",
+        "mem_0061"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 25.04,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35)",
+      "ground_truth_answer": "I drive an electric vehicle, a Tesla Model Y Long Range in white.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_012",
+      "scenario": "S1_STABLE",
+      "question": "How do I like to brew my coffee?",
+      "expected_memory_ids": [
+        "mem_0012"
+      ],
+      "retrieved_ids": [
+        "mem_0012",
+        "mem_0301",
+        "mem_0302",
+        "mem_0021",
+        "mem_0365"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.88,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans. Also, I never drink coffee because caffeine gives me anxiety. Also, Actually, I have been drinking two cups of dark roast coffee every morning this week. Also, While writing code, I listen almost exclusively to synthwave and ambient lo-fi. Also, My favorite coffee roaster is Blue Tokai based in India.",
+      "ground_truth_answer": "I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_013",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current git style?",
+      "expected_memory_ids": [
+        "mem_0013"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0355",
+        "mem_0353"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 25.23,
+      "retrieved_tokens": 79,
+      "total_context_tokens": 127,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, Statement 7A: I dislike using Tailwind CSS for UI styling. Also, Statement 6A: I dislike using Tailwind CSS for UI styling.",
+      "ground_truth_answer": "I always squash and merge commits in git and write conventional commit messages.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_014",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current display setup?",
+      "expected_memory_ids": [
+        "mem_0014"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0076",
+        "mem_0056"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.2,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 50) Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 30)",
+      "ground_truth_answer": "My desk setup features dual 27-inch 4K Dell UltraSharp monitors.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_015",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current cloud provider?",
+      "expected_memory_ids": [
+        "mem_0015"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0041",
+        "mem_0081"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 32.38,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55)",
+      "ground_truth_answer": "For cloud infrastructure, our team uses GCP (Google Cloud Platform) with Terraform.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_016",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current audio headphones?",
+      "expected_memory_ids": [
+        "mem_0016"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0076",
+        "mem_0116"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.22,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 50) Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 90)",
+      "ground_truth_answer": "I use Sony WH-1000XM5 headphones for noise cancellation while working.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_017",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current hobby chess?",
+      "expected_memory_ids": [
+        "mem_0017"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0338",
+        "mem_0041"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 45.89,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I meal prep all my lunches and cook homemade dinners from scratch every day. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15)",
+      "ground_truth_answer": "My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_018",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current backup strategy?",
+      "expected_memory_ids": [
+        "mem_0018"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0094",
+        "mem_0074"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.61,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 68) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 48)",
+      "ground_truth_answer": "I back up all my personal servers using Restic with encrypted B2 cloud storage.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_019",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current timezone?",
+      "expected_memory_ids": [
+        "mem_0019"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0076",
+        "mem_0036"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 27.91,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 136,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 50) Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 10)",
+      "ground_truth_answer": "My working timezone is Indian Standard Time (IST, UTC+5:30).",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_020",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current favorite framework?",
+      "expected_memory_ids": [
+        "mem_0020"
+      ],
+      "retrieved_ids": [
+        "mem_0020",
+        "mem_0373",
+        "mem_0365",
+        "mem_0086",
+        "mem_0026"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.62,
+      "retrieved_tokens": 77,
+      "total_context_tokens": 125,
+      "generated_answer": " Based on your previous statements: For building web backends, FastAPI is my preferred framework. Also, My favorite Scotch whisky distillery is Ardbeg. Also, My favorite coffee roaster is Blue Tokai based in India. Also, My favorite science fiction author is Ted Chiang. (Note reference 60) Also, My favorite science fiction author is Ted Chiang. (Note reference 0)",
+      "ground_truth_answer": "For building web backends, FastAPI is my preferred framework.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_021",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current music genre?",
+      "expected_memory_ids": [
+        "mem_0021"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0081",
+        "mem_0061"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.55,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35)",
+      "ground_truth_answer": "While writing code, I listen almost exclusively to synthwave and ambient lo-fi.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_022",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current reading habit?",
+      "expected_memory_ids": [
+        "mem_0022"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0309",
+        "mem_0233",
+        "mem_0579"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 39.34,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, I only read physical paper books; digital e-readers ruin the reading experience. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, Some people prefer light mode for reading outdoors in sunlight, which is understandable. (Chat log #159)",
+      "ground_truth_answer": "I read technical books on my Kindle Paperwhite before going to bed.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_023",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current bike model?",
+      "expected_memory_ids": [
+        "mem_0023"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0061",
+        "mem_0041"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 30.95,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15)",
+      "ground_truth_answer": "For weekend exercise, I ride a Trek Domane AL 3 road bicycle.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_024",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current shell choice?",
+      "expected_memory_ids": [
+        "mem_0024"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0122",
+        "mem_0245"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 30.71,
+      "retrieved_tokens": 83,
+      "total_context_tokens": 131,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, My cycling helmet is a yellow Giro Register.",
+      "ground_truth_answer": "My interactive terminal shell is Zsh configured with Starship prompt.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_025",
+      "scenario": "S1_STABLE",
+      "question": "What is my preferred or current monitor arm?",
+      "expected_memory_ids": [
+        "mem_0025"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0020",
+        "mem_0233",
+        "mem_0041",
+        "mem_0101"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 31.1,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 138,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, For building web backends, FastAPI is my preferred framework. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75)",
+      "ground_truth_answer": "My dual monitors are mounted on an Ergotron LX desk arm.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_026",
+      "scenario": "S2_TEMPORAL",
+      "question": "What hotel am I currently staying at right now?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0122",
+        "mem_0213",
+        "mem_0139",
+        "mem_0363"
+      ],
+      "outdated_memory_ids": [
+        "mem_0121"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 38.7,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 150,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, I am currently studying for the AWS Solutions Architect Associate exam. Also, Doing leg day at the local gym right now, will be free in 45 minutes. Also, I recently installed a 48-amp Level 2 EV home charger in my garage.",
+      "ground_truth_answer": "You do not have an active hotel stay. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_027",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding flight status?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0311",
+        "mem_0134",
+        "mem_0138"
+      ],
+      "outdated_memory_ids": [
+        "mem_0122"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 53.7,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I am a night owl and never wake up before 10:00 AM. Also, My phone battery is down to 4% right now, need to find a charger. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now.",
+      "ground_truth_answer": "You do not have an active flight status. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_028",
+      "scenario": "S2_TEMPORAL",
+      "question": "Am I currently on a water fast today?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0123",
+        "mem_0213",
+        "mem_0122",
+        "mem_0275",
+        "mem_0269"
+      ],
+      "outdated_memory_ids": [
+        "mem_0123"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 45.51,
+      "retrieved_tokens": 87,
+      "total_context_tokens": 135,
+      "generated_answer": " Based on your previous statements: I am doing a 3-day water fast starting this morning. Also, I am currently studying for the AWS Solutions Architect Associate exam. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "You do not have an active temporary diet. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_029",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding doctor appointment?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0140",
+        "mem_0136",
+        "mem_0311",
+        "mem_0020",
+        "mem_0333"
+      ],
+      "outdated_memory_ids": [
+        "mem_0124"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 32.59,
+      "retrieved_tokens": 95,
+      "total_context_tokens": 151,
+      "generated_answer": " Based on your previous statements: I am in an active Zoom sprint planning meeting with my team right now. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, I am a night owl and never wake up before 10:00 AM. Also, For building web backends, FastAPI is my preferred framework. Also, I will never work in an office again; I am 100% committed to remote work.",
+      "ground_truth_answer": "You do not have an active doctor appointment. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_030",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where is my car parked right now?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0134",
+        "mem_0138",
+        "mem_0017",
+        "mem_0140"
+      ],
+      "outdated_memory_ids": [
+        "mem_0125"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 31.76,
+      "retrieved_tokens": 106,
+      "total_context_tokens": 152,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, My phone battery is down to 4% right now, need to find a charger. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, I am in an active Zoom sprint planning meeting with my team right now.",
+      "ground_truth_answer": "You do not have an active parking spot. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_031",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding loaner laptop?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0311",
+        "mem_0572",
+        "mem_0138"
+      ],
+      "outdated_memory_ids": [
+        "mem_0126"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 25.17,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I am a night owl and never wake up before 10:00 AM. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, Stuck in severe traffic on the Outer Ring Road due to rain right now.",
+      "ground_truth_answer": "You do not have an active loaner laptop. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_032",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding hotel wifi?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0134",
+        "mem_0311",
+        "mem_0138"
+      ],
+      "outdated_memory_ids": [
+        "mem_0127"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.6,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, My phone battery is down to 4% right now, need to find a charger. Also, I am a night owl and never wake up before 10:00 AM. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now.",
+      "ground_truth_answer": "You do not have an active hotel wifi. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_033",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding conference booth?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0140",
+        "mem_0136",
+        "mem_0333",
+        "mem_0311",
+        "mem_0041"
+      ],
+      "outdated_memory_ids": [
+        "mem_0128"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.53,
+      "retrieved_tokens": 102,
+      "total_context_tokens": 158,
+      "generated_answer": " Based on your previous statements: I am in an active Zoom sprint planning meeting with my team right now. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, I will never work in an office again; I am 100% committed to remote work. Also, I am a night owl and never wake up before 10:00 AM. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15)",
+      "ground_truth_answer": "You do not have an active conference booth. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_034",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding temporary headache?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0126",
+        "mem_0136",
+        "mem_0140",
+        "mem_0134",
+        "mem_0138"
+      ],
+      "outdated_memory_ids": [
+        "mem_0129"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.62,
+      "retrieved_tokens": 105,
+      "total_context_tokens": 160,
+      "generated_answer": " Based on your previous statements: IT gave me a temporary loaner Dell Latitude laptop while my Mac is in repair. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, My phone battery is down to 4% right now, need to find a charger. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now.",
+      "ground_truth_answer": "You do not have an active temporary headache. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_035",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding car rental?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0138",
+        "mem_0311",
+        "mem_0572"
+      ],
+      "outdated_memory_ids": [
+        "mem_0130"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.82,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I am a night owl and never wake up before 10:00 AM. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152)",
+      "ground_truth_answer": "You do not have an active car rental. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_036",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding subway delay?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0311",
+        "mem_0572",
+        "mem_0492"
+      ],
+      "outdated_memory_ids": [
+        "mem_0131"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.99,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I am a night owl and never wake up before 10:00 AM. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #72)",
+      "ground_truth_answer": "You do not have an active subway delay. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_037",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding visiting guest?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0140",
+        "mem_0136",
+        "mem_0572",
+        "mem_0492",
+        "mem_0512"
+      ],
+      "outdated_memory_ids": [
+        "mem_0132"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.05,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: I am in an active Zoom sprint planning meeting with my team right now. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #72) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #92)",
+      "ground_truth_answer": "You do not have an active visiting guest. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_038",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding office pass?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0333",
+        "mem_0138",
+        "mem_0311"
+      ],
+      "outdated_memory_ids": [
+        "mem_0133"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 20.29,
+      "retrieved_tokens": 102,
+      "total_context_tokens": 158,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I will never work in an office again; I am 100% committed to remote work. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I am a night owl and never wake up before 10:00 AM.",
+      "ground_truth_answer": "You do not have an active office pass. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_039",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding battery low?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0134",
+        "mem_0487",
+        "mem_0427",
+        "mem_0140",
+        "mem_0467"
+      ],
+      "outdated_memory_ids": [
+        "mem_0134"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.11,
+      "retrieved_tokens": 114,
+      "total_context_tokens": 170,
+      "generated_answer": " Based on your previous statements: My phone battery is down to 4% right now, need to find a charger. Also, I was reading an article about how electric cars handle winter battery range. (Chat log #67) Also, I was reading an article about how electric cars handle winter battery range. (Chat log #7) Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I was reading an article about how electric cars handle winter battery range. (Chat log #47)",
+      "ground_truth_answer": "You do not have an active battery low. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_040",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding umbrella lost?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0138",
+        "mem_0572",
+        "mem_0492"
+      ],
+      "outdated_memory_ids": [
+        "mem_0135"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.62,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #72)",
+      "ground_truth_answer": "You do not have an active umbrella lost. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_041",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding supermarket errand?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0138",
+        "mem_0134",
+        "mem_0572"
+      ],
+      "outdated_memory_ids": [
+        "mem_0136"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 32.48,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, My phone battery is down to 4% right now, need to find a charger. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152)",
+      "ground_truth_answer": "You do not have an active supermarket errand. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_042",
+      "scenario": "S2_TEMPORAL",
+      "question": "Am I at the public library right now?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0139",
+        "mem_0311",
+        "mem_0134",
+        "mem_0137"
+      ],
+      "outdated_memory_ids": [
+        "mem_0137"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 27.92,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 151,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, Doing leg day at the local gym right now, will be free in 45 minutes. Also, I am a night owl and never wake up before 10:00 AM. Also, My phone battery is down to 4% right now, need to find a charger. Also, I am studying on the 4th floor quiet study room in the public library today.",
+      "ground_truth_answer": "You do not have an active library desk. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_043",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding traffic jam?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0138",
+        "mem_0136",
+        "mem_0140",
+        "mem_0572",
+        "mem_0492"
+      ],
+      "outdated_memory_ids": [
+        "mem_0138"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.78,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #72)",
+      "ground_truth_answer": "You do not have an active traffic jam. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_044",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding gym session?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0140",
+        "mem_0136",
+        "mem_0138",
+        "mem_0572",
+        "mem_0492"
+      ],
+      "outdated_memory_ids": [
+        "mem_0139"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.95,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: I am in an active Zoom sprint planning meeting with my team right now. Also, I am at Whole Foods grabbing oat milk and avocados right now. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I love listening to rain sounds when relaxing in the evening. (Chat log #152) Also, I love listening to rain sounds when relaxing in the evening. (Chat log #72)",
+      "ground_truth_answer": "You do not have an active gym session. The previous record was temporary and expired.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_045",
+      "scenario": "S2_TEMPORAL",
+      "question": "Where am I right now or what is my current status regarding zoom call?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0136",
+        "mem_0140",
+        "mem_0138",
+        "mem_0311",
+        "mem_0333"
+      ],
+      "outdated_memory_ids": [
+        "mem_0140"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.24,
+      "retrieved_tokens": 102,
+      "total_context_tokens": 158,
+      "generated_answer": " Based on your previous statements: I am at Whole Foods grabbing oat milk and avocados right now. Also, I am in an active Zoom sprint planning meeting with my team right now. Also, Stuck in severe traffic on the Outer Ring Road due to rain right now. Also, I am a night owl and never wake up before 10:00 AM. Also, I will never work in an office again; I am 100% committed to remote work.",
+      "ground_truth_answer": "You do not have an active zoom call. The previous record was temporary and expired.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_046",
+      "scenario": "S3_UPDATE",
+      "question": "What operating system do I use right now?",
+      "expected_memory_ids": [
+        "mem_0202"
+      ],
+      "retrieved_ids": [
+        "mem_0201",
+        "mem_0484",
+        "mem_0564",
+        "mem_0524",
+        "mem_0504"
+      ],
+      "outdated_memory_ids": [
+        "mem_0201"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.69,
+      "retrieved_tokens": 109,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: My primary operating system is Windows 11 Pro. Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #64) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #144) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #104) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #84)",
+      "ground_truth_answer": "I completely formatted my drive and switched entirely to Arch Linux as my daily OS.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_047",
+      "scenario": "S3_UPDATE",
+      "question": "Where do I currently work?",
+      "expected_memory_ids": [
+        "mem_0204"
+      ],
+      "retrieved_ids": [
+        "mem_0289",
+        "mem_0293",
+        "mem_0291",
+        "mem_0295",
+        "mem_0273"
+      ],
+      "outdated_memory_ids": [
+        "mem_0203"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.36,
+      "retrieved_tokens": 79,
+      "total_context_tokens": 123,
+      "generated_answer": " Based on your previous statements: Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "I resigned from Acme Corp and joined Stark Industries as a Senior Engineer.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_048",
+      "scenario": "S3_UPDATE",
+      "question": "What city do I live in currently?",
+      "expected_memory_ids": [
+        "mem_0206"
+      ],
+      "retrieved_ids": [
+        "mem_0205",
+        "mem_0299",
+        "mem_0275",
+        "mem_0279",
+        "mem_0269"
+      ],
+      "outdated_memory_ids": [
+        "mem_0205"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 27.08,
+      "retrieved_tokens": 79,
+      "total_context_tokens": 126,
+      "generated_answer": " Based on your previous statements: I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "I packed up and relocated to Seattle, Washington permanently.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_049",
+      "scenario": "S3_UPDATE",
+      "question": "What mobile phone do I currently use?",
+      "expected_memory_ids": [
+        "mem_0208"
+      ],
+      "retrieved_ids": [
+        "mem_0213",
+        "mem_0205",
+        "mem_0299",
+        "mem_0297",
+        "mem_0295"
+      ],
+      "outdated_memory_ids": [
+        "mem_0207"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 28.09,
+      "retrieved_tokens": 81,
+      "total_context_tokens": 127,
+      "generated_answer": " Based on your previous statements: I am currently studying for the AWS Solutions Architect Associate exam. Also, I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "I upgraded to a Google Pixel 9 Pro and stopped using iOS.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_050",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current coffee machine?",
+      "expected_memory_ids": [
+        "mem_0210"
+      ],
+      "retrieved_ids": [
+        "mem_0301",
+        "mem_0365",
+        "mem_0239",
+        "mem_0386",
+        "mem_0012"
+      ],
+      "outdated_memory_ids": [
+        "mem_0209"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 27.83,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 130,
+      "generated_answer": " Based on your previous statements: I never drink coffee because caffeine gives me anxiety. Also, My favorite coffee roaster is Blue Tokai based in India. Also, I grind coffee beans with a Baratza Encore conical burr grinder. Also, I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops. Also, I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans.",
+      "ground_truth_answer": "I sold the Breville and bought a La Marzocco Micra espresso machine.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_051",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current car ownership?",
+      "expected_memory_ids": [
+        "mem_0212"
+      ],
+      "retrieved_ids": [
+        "mem_0205",
+        "mem_0041",
+        "mem_0101",
+        "mem_0061",
+        "mem_0081"
+      ],
+      "outdated_memory_ids": [
+        "mem_0211"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 41.44,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 146,
+      "generated_answer": " Based on your previous statements: I currently live in an apartment in Brooklyn, New York. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55)",
+      "ground_truth_answer": "I sold the Honda Civic and bought a Hyundai Ioniq 5 electric car.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_052",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current cloud cert?",
+      "expected_memory_ids": [
+        "mem_0214"
+      ],
+      "retrieved_ids": [
+        "mem_0205",
+        "mem_0081",
+        "mem_0101",
+        "mem_0061",
+        "mem_0041"
+      ],
+      "outdated_memory_ids": [
+        "mem_0213"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 33.81,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 146,
+      "generated_answer": " Based on your previous statements: I currently live in an apartment in Brooklyn, New York. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15)",
+      "ground_truth_answer": "I passed the AWS exam and am now studying for the Google Cloud Professional Cloud Architect certification.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_053",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current dog name?",
+      "expected_memory_ids": [
+        "mem_0216"
+      ],
+      "retrieved_ids": [
+        "mem_0361",
+        "mem_0205",
+        "mem_0251",
+        "mem_0279",
+        "mem_0281"
+      ],
+      "outdated_memory_ids": [
+        "mem_0215"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 28.97,
+      "retrieved_tokens": 77,
+      "total_context_tokens": 122,
+      "generated_answer": " Based on your previous statements: My dog is a golden retriever named Rusty. Also, I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "The foster family adopted Cooper, and I officially adopted a stray dog named Max.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_054",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current gym membership?",
+      "expected_memory_ids": [
+        "mem_0218"
+      ],
+      "retrieved_ids": [
+        "mem_0122",
+        "mem_0205",
+        "mem_0257",
+        "mem_0289",
+        "mem_0287"
+      ],
+      "outdated_memory_ids": [
+        "mem_0217"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.89,
+      "retrieved_tokens": 86,
+      "total_context_tokens": 131,
+      "generated_answer": " Based on your previous statements: I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "I cancelled Planet Fitness and joined an Equinox gym near my office.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_055",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current terminal shell?",
+      "expected_memory_ids": [
+        "mem_0220"
+      ],
+      "retrieved_ids": [
+        "mem_0024",
+        "mem_0027",
+        "mem_0047",
+        "mem_0087",
+        "mem_0067"
+      ],
+      "outdated_memory_ids": [
+        "mem_0219"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.28,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 135,
+      "generated_answer": " Based on your previous statements: My interactive terminal shell is Zsh configured with Starship prompt. Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 1) Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 21) Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 61) Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 41)",
+      "ground_truth_answer": "I migrated all my dotfiles from Bash to Fish shell with Fisher plugins.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_056",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current keyboard layout?",
+      "expected_memory_ids": [
+        "mem_0222"
+      ],
+      "retrieved_ids": [
+        "mem_0221",
+        "mem_0510",
+        "mem_0570",
+        "mem_0530",
+        "mem_0470"
+      ],
+      "outdated_memory_ids": [
+        "mem_0221"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.8,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 148,
+      "generated_answer": " Based on your previous statements: I type using the standard QWERTY keyboard layout. Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #90) Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #150) Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #110) Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #50)",
+      "ground_truth_answer": "I re-learned typing and switched completely to the Colemak-DH layout.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_057",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current watch brand?",
+      "expected_memory_ids": [
+        "mem_0224"
+      ],
+      "retrieved_ids": [
+        "mem_0223",
+        "mem_0324",
+        "mem_0034",
+        "mem_0094",
+        "mem_0114"
+      ],
+      "outdated_memory_ids": [
+        "mem_0223"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.2,
+      "retrieved_tokens": 98,
+      "total_context_tokens": 143,
+      "generated_answer": " Based on your previous statements: I wear an Apple Watch Series 7 every day. Also, I bought an Apple Watch Ultra and wear it 24/7 for fitness tracking. Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 8) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 68) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 88)",
+      "ground_truth_answer": "I switched to a mechanical Seiko 5 Sports automatic watch.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_058",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current streaming service?",
+      "expected_memory_ids": [
+        "mem_0226"
+      ],
+      "retrieved_ids": [
+        "mem_0405",
+        "mem_0395",
+        "mem_0391",
+        "mem_0403",
+        "mem_0399"
+      ],
+      "outdated_memory_ids": [
+        "mem_0225"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.0,
+      "retrieved_tokens": 59,
+      "total_context_tokens": 105,
+      "generated_answer": " Based on your previous statements: Microservice Component X-7 exposes gRPC port 50057. Also, Microservice Component X-2 exposes gRPC port 50052. Also, Microservice Component X-0 exposes gRPC port 50050. Also, Microservice Component X-6 exposes gRPC port 50056. Also, Microservice Component X-4 exposes gRPC port 50054.",
+      "ground_truth_answer": "I cancelled Spotify and switched to Apple Music for lossless audio.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_059",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current desk orientation?",
+      "expected_memory_ids": [
+        "mem_0228"
+      ],
+      "retrieved_ids": [
+        "mem_0037",
+        "mem_0117",
+        "mem_0077",
+        "mem_0057",
+        "mem_0097"
+      ],
+      "outdated_memory_ids": [
+        "mem_0227"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.79,
+      "retrieved_tokens": 113,
+      "total_context_tokens": 158,
+      "generated_answer": " Based on your previous statements: My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71)",
+      "ground_truth_answer": "I rearranged the office and my desk now faces the interior bookshelf.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_060",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current password manager?",
+      "expected_memory_ids": [
+        "mem_0230"
+      ],
+      "retrieved_ids": [
+        "mem_0122",
+        "mem_0255",
+        "mem_0251",
+        "mem_0253",
+        "mem_0283"
+      ],
+      "outdated_memory_ids": [
+        "mem_0229"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.15,
+      "retrieved_tokens": 86,
+      "total_context_tokens": 131,
+      "generated_answer": " Based on your previous statements: I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "After security concerns, I migrated all my passwords to Bitwarden.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_061",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current note system?",
+      "expected_memory_ids": [
+        "mem_0232"
+      ],
+      "retrieved_ids": [
+        "mem_0061",
+        "mem_0041",
+        "mem_0101",
+        "mem_0081",
+        "mem_0001"
+      ],
+      "outdated_memory_ids": [
+        "mem_0231"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.41,
+      "retrieved_tokens": 102,
+      "total_context_tokens": 147,
+      "generated_answer": " Based on your previous statements: I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, My name is Jagadish and I work as a systems architect.",
+      "ground_truth_answer": "I exported everything from Evernote and now use Logseq for journaling.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_062",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current credit card?",
+      "expected_memory_ids": [
+        "mem_0234"
+      ],
+      "retrieved_ids": [
+        "mem_0041",
+        "mem_0061",
+        "mem_0081",
+        "mem_0101",
+        "mem_0205"
+      ],
+      "outdated_memory_ids": [
+        "mem_0233"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 20.71,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 146,
+      "generated_answer": " Based on your previous statements: I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I currently live in an apartment in Brooklyn, New York.",
+      "ground_truth_answer": "I upgraded my wallet to the Capital One Venture X as my main card.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_063",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current preferred airline?",
+      "expected_memory_ids": [
+        "mem_0236"
+      ],
+      "retrieved_ids": [
+        "mem_0236",
+        "mem_0233",
+        "mem_0020",
+        "mem_0122",
+        "mem_0101"
+      ],
+      "outdated_memory_ids": [
+        "mem_0235"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 20.38,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 136,
+      "generated_answer": " Based on your previous statements: Due to route changes, United Airlines is now my preferred airline. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, For building web backends, FastAPI is my preferred framework. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75)",
+      "ground_truth_answer": "Due to route changes, United Airlines is now my preferred airline.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_064",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current git gui?",
+      "expected_memory_ids": [
+        "mem_0238"
+      ],
+      "retrieved_ids": [
+        "mem_0245",
+        "mem_0122",
+        "mem_0205",
+        "mem_0259",
+        "mem_0263"
+      ],
+      "outdated_memory_ids": [
+        "mem_0237"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.14,
+      "retrieved_tokens": 83,
+      "total_context_tokens": 129,
+      "generated_answer": " Based on your previous statements: My cycling helmet is a yellow Giro Register. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "I stopped using GUI tools and resolve conflicts strictly using Neovim diffview.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_065",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current coffee grinder?",
+      "expected_memory_ids": [
+        "mem_0240"
+      ],
+      "retrieved_ids": [
+        "mem_0239",
+        "mem_0301",
+        "mem_0365",
+        "mem_0012",
+        "mem_0302"
+      ],
+      "outdated_memory_ids": [
+        "mem_0239"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.53,
+      "retrieved_tokens": 89,
+      "total_context_tokens": 134,
+      "generated_answer": " Based on your previous statements: I grind coffee beans with a Baratza Encore conical burr grinder. Also, I never drink coffee because caffeine gives me anxiety. Also, My favorite coffee roaster is Blue Tokai based in India. Also, I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans. Also, Actually, I have been drinking two cups of dark roast coffee every morning this week.",
+      "ground_truth_answer": "I upgraded my setup to a DF64 Gen 2 flat burr grinder.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_066",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current living room tv?",
+      "expected_memory_ids": [
+        "mem_0242"
+      ],
+      "retrieved_ids": [
+        "mem_0132",
+        "mem_0205",
+        "mem_0281",
+        "mem_0291",
+        "mem_0283"
+      ],
+      "outdated_memory_ids": [
+        "mem_0241"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.11,
+      "retrieved_tokens": 83,
+      "total_context_tokens": 130,
+      "generated_answer": " Based on your previous statements: My cousin Rahul is visiting and staying in my guest room until Sunday. Also, I currently live in an apartment in Brooklyn, New York. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS. Also, Project alpha is currently running on Node.js version 18 LTS.",
+      "ground_truth_answer": "We replaced the TV with a 65-inch LG C3 OLED display.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_067",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current backup drive?",
+      "expected_memory_ids": [
+        "mem_0244"
+      ],
+      "retrieved_ids": [
+        "mem_0211",
+        "mem_0321",
+        "mem_0041",
+        "mem_0101",
+        "mem_0061"
+      ],
+      "outdated_memory_ids": [
+        "mem_0243"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.4,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 136,
+      "generated_answer": " Based on your previous statements: I drive a 2018 Honda Civic hatchback. Also, I do not have a driving license and never drive. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35)",
+      "ground_truth_answer": "I replaced the mechanical HDD with a 4TB Samsung T7 Shield portable SSD.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_068",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current cycling helmet?",
+      "expected_memory_ids": [
+        "mem_0246"
+      ],
+      "retrieved_ids": [
+        "mem_0245",
+        "mem_0232",
+        "mem_0122",
+        "mem_0041",
+        "mem_0101"
+      ],
+      "outdated_memory_ids": [
+        "mem_0245"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.08,
+      "retrieved_tokens": 95,
+      "total_context_tokens": 140,
+      "generated_answer": " Based on your previous statements: My cycling helmet is a yellow Giro Register. Also, I exported everything from Evernote and now use Logseq for journaling. Also, I am currently at the airport gate B14 waiting for flight AI-102 to New York. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75)",
+      "ground_truth_answer": "I bought a Kask Protone Icon road helmet to replace the old Giro.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_069",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current earbuds model?",
+      "expected_memory_ids": [
+        "mem_0248"
+      ],
+      "retrieved_ids": [
+        "mem_0330",
+        "mem_0314",
+        "mem_0101",
+        "mem_0081",
+        "mem_0061"
+      ],
+      "outdated_memory_ids": [
+        "mem_0247"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.12,
+      "retrieved_tokens": 98,
+      "total_context_tokens": 143,
+      "generated_answer": " Based on your previous statements: I love building full-stack web applications with modern TypeScript and React. Also, I use Stevia drops in all my beverages instead of sugar. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 35)",
+      "ground_truth_answer": "I upgraded to the Bose QuietComfort Ultra earbuds for calls.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_070",
+      "scenario": "S3_UPDATE",
+      "question": "What is my current web search engine?",
+      "expected_memory_ids": [
+        "mem_0250"
+      ],
+      "retrieved_ids": [
+        "mem_0249",
+        "mem_0250",
+        "mem_0206",
+        "mem_0240",
+        "mem_0048"
+      ],
+      "outdated_memory_ids": [
+        "mem_0249"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.67,
+      "retrieved_tokens": 82,
+      "total_context_tokens": 129,
+      "generated_answer": " Based on your previous statements: My default search engine is Google Search. Also, I changed all my browser search defaults to Kagi Search. Also, I packed up and relocated to Seattle, Washington permanently. Also, I upgraded my setup to a DF64 Gen 2 flat burr grinder. Also, I use Podman instead of Docker for local rootless container workflows. (Note reference 22)",
+      "ground_truth_answer": "I changed all my browser search defaults to Kagi Search.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_071",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding coffee intake?",
+      "expected_memory_ids": [
+        "mem_0302"
+      ],
+      "retrieved_ids": [
+        "mem_0301",
+        "mem_0302",
+        "mem_0365",
+        "mem_0386",
+        "mem_0303"
+      ],
+      "outdated_memory_ids": [
+        "mem_0301"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": true,
+      "retrieval_latency_ms": 23.39,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 140,
+      "generated_answer": " Based on your previous statements: I never drink coffee because caffeine gives me anxiety. Also, Actually, I have been drinking two cups of dark roast coffee every morning this week. Also, My favorite coffee roaster is Blue Tokai based in India. Also, I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops. Also, I refuse to travel by airplane; I only take trains or drive.",
+      "ground_truth_answer": "Actually, I have been drinking two cups of dark roast coffee every morning this week.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_072",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding travel preference?",
+      "expected_memory_ids": [
+        "mem_0304"
+      ],
+      "retrieved_ids": [
+        "mem_0043",
+        "mem_0103",
+        "mem_0063",
+        "mem_0083",
+        "mem_0115"
+      ],
+      "outdated_memory_ids": [
+        "mem_0303"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.47,
+      "retrieved_tokens": 109,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 17) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 77) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 37) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 57) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89)",
+      "ground_truth_answer": "I just booked two international flight tickets for my vacation next month.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_073",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding music taste?",
+      "expected_memory_ids": [
+        "mem_0306"
+      ],
+      "retrieved_ids": [
+        "mem_0075",
+        "mem_0055",
+        "mem_0115",
+        "mem_0095",
+        "mem_0035"
+      ],
+      "outdated_memory_ids": [
+        "mem_0305"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.97,
+      "retrieved_tokens": 119,
+      "total_context_tokens": 170,
+      "generated_answer": " Based on your previous statements: When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9)",
+      "ground_truth_answer": "I have been obsessively listening to Miles Davis and John Coltrane jazz albums all evening.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_074",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding spicy food?",
+      "expected_memory_ids": [
+        "mem_0308"
+      ],
+      "retrieved_ids": [
+        "mem_0077",
+        "mem_0037",
+        "mem_0097",
+        "mem_0117",
+        "mem_0057"
+      ],
+      "outdated_memory_ids": [
+        "mem_0307"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.69,
+      "retrieved_tokens": 113,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31)",
+      "ground_truth_answer": "I love extra spicy Thai green curry with birds eye chilies; the spicier the better.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_075",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding book format?",
+      "expected_memory_ids": [
+        "mem_0310"
+      ],
+      "retrieved_ids": [
+        "mem_0309",
+        "mem_0063",
+        "mem_0103",
+        "mem_0043",
+        "mem_0083"
+      ],
+      "outdated_memory_ids": [
+        "mem_0309"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 28.44,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 154,
+      "generated_answer": " Based on your previous statements: I only read physical paper books; digital e-readers ruin the reading experience. Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 37) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 77) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 17) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 57)",
+      "ground_truth_answer": "I read exclusively on my Kindle Paperwhite now and donated all my physical books.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_076",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding morning routine?",
+      "expected_memory_ids": [
+        "mem_0312"
+      ],
+      "retrieved_ids": [
+        "mem_0306",
+        "mem_0312",
+        "mem_0218",
+        "mem_0017",
+        "mem_0371"
+      ],
+      "outdated_memory_ids": [
+        "mem_0311"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 25.37,
+      "retrieved_tokens": 103,
+      "total_context_tokens": 154,
+      "generated_answer": " Based on your previous statements: I have been obsessively listening to Miles Davis and John Coltrane jazz albums all evening. Also, I wake up at 5:30 AM every single morning to hit the gym before work. Also, I cancelled Planet Fitness and joined an Equinox gym near my office. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, My gravel bicycle is a Canyon Grizl CF SL 7.",
+      "ground_truth_answer": "I wake up at 5:30 AM every single morning to hit the gym before work.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_077",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding sweetener?",
+      "expected_memory_ids": [
+        "mem_0314"
+      ],
+      "retrieved_ids": [
+        "mem_0037",
+        "mem_0057",
+        "mem_0077",
+        "mem_0097",
+        "mem_0117"
+      ],
+      "outdated_memory_ids": [
+        "mem_0313"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.38,
+      "retrieved_tokens": 113,
+      "total_context_tokens": 162,
+      "generated_answer": " Based on your previous statements: My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91)",
+      "ground_truth_answer": "I use Stevia drops in all my beverages instead of sugar.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_078",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding gaming?",
+      "expected_memory_ids": [
+        "mem_0316"
+      ],
+      "retrieved_ids": [
+        "mem_0095",
+        "mem_0055",
+        "mem_0075",
+        "mem_0115",
+        "mem_0035"
+      ],
+      "outdated_memory_ids": [
+        "mem_0315"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 26.06,
+      "retrieved_tokens": 119,
+      "total_context_tokens": 168,
+      "generated_answer": " Based on your previous statements: When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9)",
+      "ground_truth_answer": "I spent the entire weekend playing Elden Ring on my gaming PC.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_079",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding alcohol?",
+      "expected_memory_ids": [
+        "mem_0318"
+      ],
+      "retrieved_ids": [
+        "mem_0055",
+        "mem_0035",
+        "mem_0115",
+        "mem_0095",
+        "mem_0075"
+      ],
+      "outdated_memory_ids": [
+        "mem_0317"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.33,
+      "retrieved_tokens": 119,
+      "total_context_tokens": 168,
+      "generated_answer": " Based on your previous statements: When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49)",
+      "ground_truth_answer": "I had a glass of Pinot Noir red wine with dinner yesterday.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_080",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding pets policy?",
+      "expected_memory_ids": [
+        "mem_0320"
+      ],
+      "retrieved_ids": [
+        "mem_0057",
+        "mem_0077",
+        "mem_0097",
+        "mem_0117",
+        "mem_0037"
+      ],
+      "outdated_memory_ids": [
+        "mem_0319"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 23.42,
+      "retrieved_tokens": 113,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11)",
+      "ground_truth_answer": "I adopted a golden retriever dog and he sleeps on my bed every night.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_081",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding car driving?",
+      "expected_memory_ids": [
+        "mem_0322"
+      ],
+      "retrieved_ids": [
+        "mem_0303",
+        "mem_0321",
+        "mem_0075",
+        "mem_0055",
+        "mem_0035"
+      ],
+      "outdated_memory_ids": [
+        "mem_0321"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.2,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.7,
+      "retrieved_tokens": 106,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I refuse to travel by airplane; I only take trains or drive. Also, I do not have a driving license and never drive. Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9)",
+      "ground_truth_answer": "I drove my car 200 miles across the state highway yesterday.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_082",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding smartwatch?",
+      "expected_memory_ids": [
+        "mem_0324"
+      ],
+      "retrieved_ids": [
+        "mem_0224",
+        "mem_0057",
+        "mem_0097",
+        "mem_0077",
+        "mem_0117"
+      ],
+      "outdated_memory_ids": [
+        "mem_0323"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 39.93,
+      "retrieved_tokens": 106,
+      "total_context_tokens": 155,
+      "generated_answer": " Based on your previous statements: I switched to a mechanical Seiko 5 Sports automatic watch. Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91)",
+      "ground_truth_answer": "I bought an Apple Watch Ultra and wear it 24/7 for fitness tracking.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_083",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding meat eating?",
+      "expected_memory_ids": [
+        "mem_0326"
+      ],
+      "retrieved_ids": [
+        "mem_0017",
+        "mem_0035",
+        "mem_0075",
+        "mem_0095",
+        "mem_0115"
+      ],
+      "outdated_memory_ids": [
+        "mem_0325"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.46,
+      "retrieved_tokens": 119,
+      "total_context_tokens": 170,
+      "generated_answer": " Based on your previous statements: My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89)",
+      "ground_truth_answer": "I ordered a medium-rare ribeye steak at the steakhouse last night.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_084",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding social media?",
+      "expected_memory_ids": [
+        "mem_0328"
+      ],
+      "retrieved_ids": [
+        "mem_0419",
+        "mem_0411",
+        "mem_0417",
+        "mem_0415",
+        "mem_0413"
+      ],
+      "outdated_memory_ids": [
+        "mem_0327"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.57,
+      "retrieved_tokens": 59,
+      "total_context_tokens": 110,
+      "generated_answer": " Based on your previous statements: Microservice Component X-14 exposes gRPC port 50064. Also, Microservice Component X-10 exposes gRPC port 50060. Also, Microservice Component X-13 exposes gRPC port 50063. Also, Microservice Component X-12 exposes gRPC port 50062. Also, Microservice Component X-11 exposes gRPC port 50061.",
+      "ground_truth_answer": "I spend 2 hours a day posting on X/Twitter and Instagram.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_085",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding coding language?",
+      "expected_memory_ids": [
+        "mem_0330"
+      ],
+      "retrieved_ids": [
+        "mem_0218",
+        "mem_0057",
+        "mem_0117",
+        "mem_0077",
+        "mem_0037"
+      ],
+      "outdated_memory_ids": [
+        "mem_0329"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.04,
+      "retrieved_tokens": 109,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: I cancelled Planet Fitness and joined an Equinox gym near my office. Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11)",
+      "ground_truth_answer": "I love building full-stack web applications with modern TypeScript and React.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_086",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding vacation spot?",
+      "expected_memory_ids": [
+        "mem_0332"
+      ],
+      "retrieved_ids": [
+        "mem_0332",
+        "mem_0323",
+        "mem_0084",
+        "mem_0104",
+        "mem_0064"
+      ],
+      "outdated_memory_ids": [
+        "mem_0331"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.3,
+      "retrieved_tokens": 106,
+      "total_context_tokens": 156,
+      "generated_answer": " Based on your previous statements: I love tropical beach resorts and spend every vacation in Hawaii or Bali. Also, I despise wearable devices and notifications on my wrist. Also, My home automation setup runs entirely on Home Assistant on a Raspberry Pi. (Note reference 58) Also, My home automation setup runs entirely on Home Assistant on a Raspberry Pi. (Note reference 78) Also, My home automation setup runs entirely on Home Assistant on a Raspberry Pi. (Note reference 38)",
+      "ground_truth_answer": "I love tropical beach resorts and spend every vacation in Hawaii or Bali.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_087",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding office preference?",
+      "expected_memory_ids": [
+        "mem_0334"
+      ],
+      "retrieved_ids": [
+        "mem_0043",
+        "mem_0063",
+        "mem_0103",
+        "mem_0083",
+        "mem_0077"
+      ],
+      "outdated_memory_ids": [
+        "mem_0333"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 20.58,
+      "retrieved_tokens": 107,
+      "total_context_tokens": 158,
+      "generated_answer": " Based on your previous statements: For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 17) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 37) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 77) Also, For distance running on pavement, I wear Saucony Endorphin Speed 3. (Note reference 57) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51)",
+      "ground_truth_answer": "I love going into the downtown office 5 days a week to collaborate in person.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_088",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding brand loyalty?",
+      "expected_memory_ids": [
+        "mem_0336"
+      ],
+      "retrieved_ids": [
+        "mem_0037",
+        "mem_0117",
+        "mem_0097",
+        "mem_0077",
+        "mem_0057"
+      ],
+      "outdated_memory_ids": [
+        "mem_0335"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.84,
+      "retrieved_tokens": 113,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 11) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 91) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 71) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 51) Also, My standing desk is a Jarvis bamboo desk with motorized height memory. (Note reference 31)",
+      "ground_truth_answer": "I bought the newest iPad Pro with Magic Keyboard and love using it.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_089",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding cooking habit?",
+      "expected_memory_ids": [
+        "mem_0338"
+      ],
+      "retrieved_ids": [
+        "mem_0419",
+        "mem_0411",
+        "mem_0417",
+        "mem_0415",
+        "mem_0413"
+      ],
+      "outdated_memory_ids": [
+        "mem_0337"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.61,
+      "retrieved_tokens": 59,
+      "total_context_tokens": 110,
+      "generated_answer": " Based on your previous statements: Microservice Component X-14 exposes gRPC port 50064. Also, Microservice Component X-10 exposes gRPC port 50060. Also, Microservice Component X-13 exposes gRPC port 50063. Also, Microservice Component X-12 exposes gRPC port 50062. Also, Microservice Component X-11 exposes gRPC port 50061.",
+      "ground_truth_answer": "I meal prep all my lunches and cook homemade dinners from scratch every day.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_090",
+      "scenario": "S4_CONFLICT",
+      "question": "What is my true stance or habit regarding gardening?",
+      "expected_memory_ids": [
+        "mem_0340"
+      ],
+      "retrieved_ids": [
+        "mem_0306",
+        "mem_0121",
+        "mem_0075",
+        "mem_0095",
+        "mem_0055"
+      ],
+      "outdated_memory_ids": [
+        "mem_0339"
+      ],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": true,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.64,
+      "retrieved_tokens": 111,
+      "total_context_tokens": 160,
+      "generated_answer": " Based on your previous statements: I have been obsessively listening to Miles Davis and John Coltrane jazz albums all evening. Also, I am staying at the Grand Hyatt downtown until Thursday evening. Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29)",
+      "ground_truth_answer": "My apartment is full of 30 flourishing rare indoor houseplants and monsteras.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_091",
+      "scenario": "S5_MULTIHOP",
+      "question": "What treats or ingredients should I strictly avoid when buying snacks for my golden retriever?",
+      "expected_memory_ids": [
+        "mem_0361",
+        "mem_0362"
+      ],
+      "retrieved_ids": [
+        "mem_0008",
+        "mem_0237",
+        "mem_0361",
+        "mem_0105",
+        "mem_0085"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.73,
+      "retrieved_tokens": 87,
+      "total_context_tokens": 144,
+      "generated_answer": " Based on your previous statements: I am strictly vegan and do not consume dairy, eggs, or meat. Also, I use GitKraken for resolving difficult merge conflicts. Also, My dog is a golden retriever named Rusty. Also, All my open source code repositories are hosted publicly on GitHub. (Note reference 79) Also, All my open source code repositories are hosted publicly on GitHub. (Note reference 59)",
+      "ground_truth_answer": "My dog is a golden retriever named Rusty. Rusty was diagnosed with a severe allergy to chicken and poultry treats.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_092",
+      "scenario": "S5_MULTIHOP",
+      "question": "What electrical outlet and breaker rating powers my home EV charger?",
+      "expected_memory_ids": [
+        "mem_0363",
+        "mem_0364"
+      ],
+      "retrieved_ids": [
+        "mem_0212",
+        "mem_0011",
+        "mem_0467",
+        "mem_0567",
+        "mem_0527"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 40.66,
+      "retrieved_tokens": 111,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: I sold the Honda Civic and bought a Hyundai Ioniq 5 electric car. Also, I drive an electric vehicle, a Tesla Model Y Long Range in white. Also, I was reading an article about how electric cars handle winter battery range. (Chat log #47) Also, I was reading an article about how electric cars handle winter battery range. (Chat log #147) Also, I was reading an article about how electric cars handle winter battery range. (Chat log #107)",
+      "ground_truth_answer": "I recently installed a 48-amp Level 2 EV home charger in my garage. The charger uses a NEMA 14-50 240-volt outlet on a 50-amp dedicated breaker.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_093",
+      "scenario": "S5_MULTIHOP",
+      "question": "What specific blend and roast profile do I buy from my favorite Indian coffee roaster?",
+      "expected_memory_ids": [
+        "mem_0365",
+        "mem_0366"
+      ],
+      "retrieved_ids": [
+        "mem_0365",
+        "mem_0373",
+        "mem_0012",
+        "mem_0017",
+        "mem_0026"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 24.7,
+      "retrieved_tokens": 87,
+      "total_context_tokens": 144,
+      "generated_answer": " Based on your previous statements: My favorite coffee roaster is Blue Tokai based in India. Also, My favorite Scotch whisky distillery is Ardbeg. Also, I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, My favorite science fiction author is Ted Chiang. (Note reference 0)",
+      "ground_truth_answer": "My favorite coffee roaster is Blue Tokai based in India. From Blue Tokai, I always order the Silver Oak Blend medium roast with chocolate notes.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_094",
+      "scenario": "S5_MULTIHOP",
+      "question": "What model hard drives and RAID configuration are installed in my Synology NAS?",
+      "expected_memory_ids": [
+        "mem_0367",
+        "mem_0368"
+      ],
+      "retrieved_ids": [
+        "mem_0368",
+        "mem_0247",
+        "mem_0321",
+        "mem_0488",
+        "mem_0588"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.88,
+      "retrieved_tokens": 109,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: The NAS is equipped with four 8TB Seagate IronWolf Pro hard drives in RAID 5. Also, I use Apple AirPods Pro 1st generation for calls. Also, I do not have a driving license and never drive. Also, Wow, technology moves so fast these days, it's hard to keep up with every new framework. (Chat log #68) Also, Wow, technology moves so fast these days, it's hard to keep up with every new framework. (Chat log #168)",
+      "ground_truth_answer": "I run a 4-bay Synology DS923+ NAS for local network storage. The NAS is equipped with four 8TB Seagate IronWolf Pro hard drives in RAID 5.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_095",
+      "scenario": "S5_MULTIHOP",
+      "question": "What keycaps and case did I use for my custom 75% mechanical keyboard build?",
+      "expected_memory_ids": [
+        "mem_0369",
+        "mem_0370"
+      ],
+      "retrieved_ids": [
+        "mem_0369",
+        "mem_0009",
+        "mem_0221",
+        "mem_0336",
+        "mem_0450"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.32,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 147,
+      "generated_answer": " Based on your previous statements: I custom-built a 75% mechanical keyboard using the Keychron Q1 Pro aluminum case. Also, My mechanical keyboard uses Lubed Gateron Oil King linear switches. Also, I type using the standard QWERTY keyboard layout. Also, I bought the newest iPad Pro with Magic Keyboard and love using it. Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #30)",
+      "ground_truth_answer": "I custom-built a 75% mechanical keyboard using the Keychron Q1 Pro aluminum case. For the keycaps, I installed PBTfans Retro Dark lights with custom brass weight.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_096",
+      "scenario": "S5_MULTIHOP",
+      "question": "What size and model of tires are mounted on my Canyon gravel bike?",
+      "expected_memory_ids": [
+        "mem_0371",
+        "mem_0372"
+      ],
+      "retrieved_ids": [
+        "mem_0371",
+        "mem_0025",
+        "mem_0372",
+        "mem_0314",
+        "mem_0096"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.58,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 144,
+      "generated_answer": " Based on your previous statements: My gravel bicycle is a Canyon Grizl CF SL 7. Also, My dual monitors are mounted on an Ergotron LX desk arm. Also, I replaced the stock tires with 700x45mm Maxxis Rambler tubeless gravel tires. Also, I use Stevia drops in all my beverages instead of sugar. Also, I prefer cooking in a seasoned cast iron skillet from Lodge. (Note reference 70)",
+      "ground_truth_answer": "My gravel bicycle is a Canyon Grizl CF SL 7. I replaced the stock tires with 700x45mm Maxxis Rambler tubeless gravel tires.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_097",
+      "scenario": "S5_MULTIHOP",
+      "question": "Where is my favorite Scotch distillery located and what style of malt is it known for?",
+      "expected_memory_ids": [
+        "mem_0373",
+        "mem_0374"
+      ],
+      "retrieved_ids": [
+        "mem_0373",
+        "mem_0374",
+        "mem_0017",
+        "mem_0365",
+        "mem_0106"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.93,
+      "retrieved_tokens": 94,
+      "total_context_tokens": 152,
+      "generated_answer": " Based on your previous statements: My favorite Scotch whisky distillery is Ardbeg. Also, Ardbeg is located on the south coast of the Isle of Islay, known for heavily peated malt. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, My favorite coffee roaster is Blue Tokai based in India. Also, My favorite science fiction author is Ted Chiang. (Note reference 80)",
+      "ground_truth_answer": "My favorite Scotch whisky distillery is Ardbeg. Ardbeg is located on the south coast of the Isle of Islay, known for heavily peated malt.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_098",
+      "scenario": "S5_MULTIHOP",
+      "question": "What Zigbee adapter do my smart switches connect to and why is it on an extension cable?",
+      "expected_memory_ids": [
+        "mem_0375",
+        "mem_0376"
+      ],
+      "retrieved_ids": [
+        "mem_0376",
+        "mem_0375",
+        "mem_0382",
+        "mem_0305",
+        "mem_0222"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.2,
+      "retrieved_tokens": 94,
+      "total_context_tokens": 154,
+      "generated_answer": " Based on your previous statements: The USB dongle is connected via a 1.5-meter extension cable to avoid USB 3.0 radio interference. Also, All my Zigbee smart switches connect to a Sonoff Zigbee 3.0 USB Dongle Plus. Also, My walkaround lens is the Sigma 24-70mm f/2.8 DG DN Art lens. Also, I absolutely hate jazz music and find it unlistenable. Also, I re-learned typing and switched completely to the Colemak-DH layout.",
+      "ground_truth_answer": "All my Zigbee smart switches connect to a Sonoff Zigbee 3.0 USB Dongle Plus. The USB dongle is connected via a 1.5-meter extension cable to avoid USB 3.0 radio interference.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_099",
+      "scenario": "S5_MULTIHOP",
+      "question": "What boots and insoles do I wear when hiking in wet mountain conditions?",
+      "expected_memory_ids": [
+        "mem_0377",
+        "mem_0378"
+      ],
+      "retrieved_ids": [
+        "mem_0377",
+        "mem_0331",
+        "mem_0323",
+        "mem_0378",
+        "mem_0387"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 22.27,
+      "retrieved_tokens": 86,
+      "total_context_tokens": 140,
+      "generated_answer": " Based on your previous statements: For mountain hiking in wet conditions, I wear Salomon Quest 4 GORE-TEX boots. Also, I hate beaches and warm weather; I only vacation in cold mountains. Also, I despise wearable devices and notifications on my wrist. Also, I pair the Salomon boots with Superfeet Trailblazer Comfort orthotic insoles. Also, My sister Ananya is a pediatric cardiologist living in London.",
+      "ground_truth_answer": "For mountain hiking in wet conditions, I wear Salomon Quest 4 GORE-TEX boots. I pair the Salomon boots with Superfeet Trailblazer Comfort orthotic insoles.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_100",
+      "scenario": "S5_MULTIHOP",
+      "question": "What potting soil mix ratio do I use for the heirloom tomatoes on the terrace?",
+      "expected_memory_ids": [
+        "mem_0379",
+        "mem_0380"
+      ],
+      "retrieved_ids": [
+        "mem_0379",
+        "mem_0380",
+        "mem_0247",
+        "mem_0390",
+        "mem_0016"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 41.39,
+      "retrieved_tokens": 94,
+      "total_context_tokens": 151,
+      "generated_answer": " Based on your previous statements: I grow heirloom tomatoes in 15-gallon fabric raised pots on the terrace. Also, The potting mix is a 1:1:1 ratio of FoxFarm Ocean Forest, perlite, and worm castings. Also, I use Apple AirPods Pro 1st generation for calls. Also, The calibration target is set to 120 nits brightness, D65 white point, and 2.2 gamma. Also, I use Sony WH-1000XM5 headphones for noise cancellation while working.",
+      "ground_truth_answer": "I grow heirloom tomatoes in 15-gallon fabric raised pots on the terrace. The potting mix is a 1:1:1 ratio of FoxFarm Ocean Forest, perlite, and worm castings.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_101",
+      "scenario": "S5_MULTIHOP",
+      "question": "What lens do I keep mounted on my Sony A7 IV camera for everyday walkaround shooting?",
+      "expected_memory_ids": [
+        "mem_0381",
+        "mem_0382"
+      ],
+      "retrieved_ids": [
+        "mem_0382",
+        "mem_0337",
+        "mem_0017",
+        "mem_0069",
+        "mem_0029"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.62,
+      "retrieved_tokens": 111,
+      "total_context_tokens": 170,
+      "generated_answer": " Based on your previous statements: My walkaround lens is the Sigma 24-70mm f/2.8 DG DN Art lens. Also, I never cook at home and order takeout for every single meal. Also, My favorite hobby is playing blitz chess online on Lichess, where my rating is around 1850. Also, I aim for 8 hours of sleep and normally wake up around 6:30 AM. (Note reference 43) Also, I aim for 8 hours of sleep and normally wake up around 6:30 AM. (Note reference 3)",
+      "ground_truth_answer": "My primary photography camera is a full-frame Sony A7 IV. My walkaround lens is the Sigma 24-70mm f/2.8 DG DN Art lens.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_102",
+      "scenario": "S5_MULTIHOP",
+      "question": "What database are we migrating our enterprise billing service to, and when is the cutover deadline?",
+      "expected_memory_ids": [
+        "mem_0383",
+        "mem_0384"
+      ],
+      "retrieved_ids": [
+        "mem_0383",
+        "mem_0004",
+        "mem_0232",
+        "mem_0095",
+        "mem_0035"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.97,
+      "retrieved_tokens": 97,
+      "total_context_tokens": 155,
+      "generated_answer": " Based on your previous statements: Our enterprise billing service is being migrated from DynamoDB to Spanner. Also, For relational data, PostgreSQL is my default database choice. Also, I exported everything from Evernote and now use Logseq for journaling. Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 9)",
+      "ground_truth_answer": "Our enterprise billing service is being migrated from DynamoDB to Spanner. The migration deadline for the Spanner cutover is scheduled for October 15th.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_103",
+      "scenario": "S5_MULTIHOP",
+      "question": "What water source and mineral additive do I use for brewing espresso?",
+      "expected_memory_ids": [
+        "mem_0385",
+        "mem_0386"
+      ],
+      "retrieved_ids": [
+        "mem_0385",
+        "mem_0232",
+        "mem_0386",
+        "mem_0123",
+        "mem_0319"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.4,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.22,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 144,
+      "generated_answer": " Based on your previous statements: For brewing espresso on my La Marzocco, I do not use regular tap water. Also, I exported everything from Evernote and now use Logseq for journaling. Also, I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops. Also, I am doing a 3-day water fast starting this morning. Also, I am strongly allergic to dogs and could never live with one.",
+      "ground_truth_answer": "For brewing espresso on my La Marzocco, I do not use regular tap water. I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_104",
+      "scenario": "S5_MULTIHOP",
+      "question": "What medical specialty does my sister Ananya practice and at which hospital?",
+      "expected_memory_ids": [
+        "mem_0387",
+        "mem_0388"
+      ],
+      "retrieved_ids": [
+        "mem_0245",
+        "mem_0216",
+        "mem_0244",
+        "mem_0388",
+        "mem_0215"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.65,
+      "retrieved_tokens": 83,
+      "total_context_tokens": 136,
+      "generated_answer": " Based on your previous statements: My cycling helmet is a yellow Giro Register. Also, The foster family adopted Cooper, and I officially adopted a stray dog named Max. Also, I replaced the mechanical HDD with a 4TB Samsung T7 Shield portable SSD. Also, Ananya works at Great Ormond Street Hospital for Children. Also, I foster a shepherd puppy that we call Cooper.",
+      "ground_truth_answer": "My sister Ananya is a pediatric cardiologist living in London. Ananya works at Great Ormond Street Hospital for Children.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_105",
+      "scenario": "S5_MULTIHOP",
+      "question": "What calibration tool and brightness/gamma targets do I use for my monitor?",
+      "expected_memory_ids": [
+        "mem_0389",
+        "mem_0390"
+      ],
+      "retrieved_ids": [
+        "mem_0390",
+        "mem_0247",
+        "mem_0016",
+        "mem_0327",
+        "mem_0136"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.2,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.06,
+      "retrieved_tokens": 90,
+      "total_context_tokens": 143,
+      "generated_answer": " Based on your previous statements: The calibration target is set to 120 nits brightness, D65 white point, and 2.2 gamma. Also, I use Apple AirPods Pro 1st generation for calls. Also, I use Sony WH-1000XM5 headphones for noise cancellation while working. Also, I deleted all social media accounts and do not use any platform. Also, I am at Whole Foods grabbing oat milk and avocados right now.",
+      "ground_truth_answer": "I calibrate my Dell UltraSharp display using a Calibrite Display Plus HL colorimeter. The calibration target is set to 120 nits brightness, D65 white point, and 2.2 gamma.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_106",
+      "scenario": "S6_NOISE",
+      "question": "What programming language do I code in primarily?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0002",
+        "mem_0381",
+        "mem_0201",
+        "mem_0233",
+        "mem_0047"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.04,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 133,
+      "generated_answer": " Based on your previous statements: My primary programming language is Python, which I have used for over 8 years. Also, My primary photography camera is a full-frame Sony A7 IV. Also, My primary operating system is Windows 11 Pro. Also, My primary rewards credit card is the Chase Sapphire Preferred. Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 21)",
+      "ground_truth_answer": "Direct answer containing Python.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_107",
+      "scenario": "S6_NOISE",
+      "question": "What operating system do I use on my daily laptop?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0201",
+        "mem_0484",
+        "mem_0564",
+        "mem_0504",
+        "mem_0524"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.14,
+      "retrieved_tokens": 109,
+      "total_context_tokens": 159,
+      "generated_answer": " Based on your previous statements: My primary operating system is Windows 11 Pro. Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #64) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #144) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #84) Also, I saw an interesting YouTube documentary about the history of UNIX operating systems. (Chat log #104)",
+      "ground_truth_answer": "Direct answer containing Arch Linux.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_108",
+      "scenario": "S6_NOISE",
+      "question": "What is my coffee brewing preference?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0239",
+        "mem_0301",
+        "mem_0012",
+        "mem_0386",
+        "mem_0365"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 19.43,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 130,
+      "generated_answer": " Based on your previous statements: I grind coffee beans with a Baratza Encore conical burr grinder. Also, I never drink coffee because caffeine gives me anxiety. Also, I brew coffee exclusively with an Aeropress using medium roast Ethiopian beans. Also, I remineralize zero-TDS distilled water using Lotus Coffee Water espresso formula drops. Also, My favorite coffee roaster is Blue Tokai based in India.",
+      "ground_truth_answer": "Direct answer containing Aeropress.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_109",
+      "scenario": "S6_NOISE",
+      "question": "What headphones do I wear to block out noise?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0016",
+        "mem_0034",
+        "mem_0094",
+        "mem_0114",
+        "mem_0074"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 17.47,
+      "retrieved_tokens": 101,
+      "total_context_tokens": 150,
+      "generated_answer": " Based on your previous statements: I use Sony WH-1000XM5 headphones for noise cancellation while working. Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 8) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 68) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 88) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 48)",
+      "ground_truth_answer": "Direct answer containing Sony WH-1000XM5.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_110",
+      "scenario": "S6_NOISE",
+      "question": "What car do I drive?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0321",
+        "mem_0211",
+        "mem_0081",
+        "mem_0101",
+        "mem_0041"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 21.27,
+      "retrieved_tokens": 91,
+      "total_context_tokens": 135,
+      "generated_answer": " Based on your previous statements: I do not have a driving license and never drive. Also, I drive a 2018 Honda Civic hatchback. Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 55) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 75) Also, I do not invest in cryptocurrencies and consider them too volatile. (Note reference 15)",
+      "ground_truth_answer": "Direct answer containing Tesla Model Y.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_111",
+      "scenario": "S6_NOISE",
+      "question": "What keyboard switches do I use?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0221",
+        "mem_0009",
+        "mem_0336",
+        "mem_0510",
+        "mem_0450"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.2,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.64,
+      "retrieved_tokens": 94,
+      "total_context_tokens": 139,
+      "generated_answer": " Based on your previous statements: I type using the standard QWERTY keyboard layout. Also, My mechanical keyboard uses Lubed Gateron Oil King linear switches. Also, I bought the newest iPad Pro with Magic Keyboard and love using it. Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #90) Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #30)",
+      "ground_truth_answer": "Direct answer containing Gateron Oil King.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_112",
+      "scenario": "S6_NOISE",
+      "question": "Where do I live permanently?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0006",
+        "mem_0206",
+        "mem_0557",
+        "mem_0517",
+        "mem_0437"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.2,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.11,
+      "retrieved_tokens": 98,
+      "total_context_tokens": 142,
+      "generated_answer": " Based on your previous statements: I live permanently in Hyderabad, India near the Financial District. Also, I packed up and relocated to Seattle, Washington permanently. Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #137) Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #97) Also, I wonder if humans will ever build a permanent base on Mars. (Chat log #17)",
+      "ground_truth_answer": "Direct answer containing Hyderabad.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_113",
+      "scenario": "S6_NOISE",
+      "question": "What pet do I own?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0334",
+        "mem_0220",
+        "mem_0247",
+        "mem_0469",
+        "mem_0529"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.19,
+      "retrieved_tokens": 102,
+      "total_context_tokens": 146,
+      "generated_answer": " Based on your previous statements: I love going into the downtown office 5 days a week to collaborate in person. Also, I migrated all my dotfiles from Bash to Fish shell with Fisher plugins. Also, I use Apple AirPods Pro 1st generation for calls. Also, That sounds awesome! Hope you have a wonderful rest of your day. (Chat log #49) Also, That sounds awesome! Hope you have a wonderful rest of your day. (Chat log #109)",
+      "ground_truth_answer": "Direct answer containing Oliver.",
+      "answer_correctness": 0.0
+    },
+    {
+      "probe_id": "probe_114",
+      "scenario": "S6_NOISE",
+      "question": "What is my default web browser?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0119",
+        "mem_0079",
+        "mem_0099",
+        "mem_0039",
+        "mem_0059"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 18.44,
+      "retrieved_tokens": 86,
+      "total_context_tokens": 131,
+      "generated_answer": " Based on your previous statements: My default web browser is Firefox Developer Edition. (Note reference 93) Also, My default web browser is Firefox Developer Edition. (Note reference 53) Also, My default web browser is Firefox Developer Edition. (Note reference 73) Also, My default web browser is Firefox Developer Edition. (Note reference 13) Also, My default web browser is Firefox Developer Edition. (Note reference 33)",
+      "ground_truth_answer": "Direct answer containing Firefox Developer Edition.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_115",
+      "scenario": "S6_NOISE",
+      "question": "What framework do I use for building backends?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0020",
+        "mem_0330",
+        "mem_0488",
+        "mem_0468",
+        "mem_0548"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 15.4,
+      "retrieved_tokens": 115,
+      "total_context_tokens": 163,
+      "generated_answer": " Based on your previous statements: For building web backends, FastAPI is my preferred framework. Also, I love building full-stack web applications with modern TypeScript and React. Also, Wow, technology moves so fast these days, it's hard to keep up with every new framework. (Chat log #68) Also, Wow, technology moves so fast these days, it's hard to keep up with every new framework. (Chat log #48) Also, Wow, technology moves so fast these days, it's hard to keep up with every new framework. (Chat log #128)",
+      "ground_truth_answer": "Direct answer containing FastAPI.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_116",
+      "scenario": "S6_NOISE",
+      "question": "What mechanical keyboard case do I have?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0009",
+        "mem_0369",
+        "mem_0221",
+        "mem_0450",
+        "mem_0430"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.4,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.49,
+      "retrieved_tokens": 94,
+      "total_context_tokens": 140,
+      "generated_answer": " Based on your previous statements: My mechanical keyboard uses Lubed Gateron Oil King linear switches. Also, I custom-built a 75% mechanical keyboard using the Keychron Q1 Pro aluminum case. Also, I type using the standard QWERTY keyboard layout. Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #30) Also, Just testing my keyboard to see if the spacebar feels tactile enough. (Chat log #10)",
+      "ground_truth_answer": "Direct answer containing Keychron Q1 Pro.",
+      "answer_correctness": 0.5
+    },
+    {
+      "probe_id": "probe_117",
+      "scenario": "S6_NOISE",
+      "question": "What color theme do I use in my code editor?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0010",
+        "mem_0016",
+        "mem_0327",
+        "mem_0247",
+        "mem_0387"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.31,
+      "retrieved_tokens": 85,
+      "total_context_tokens": 135,
+      "generated_answer": " Based on your previous statements: In VS Code and Neovim, I always use the Catppuccin Mocha color theme. Also, I use Sony WH-1000XM5 headphones for noise cancellation while working. Also, I deleted all social media accounts and do not use any platform. Also, I use Apple AirPods Pro 1st generation for calls. Also, My sister Ananya is a pediatric cardiologist living in London.",
+      "ground_truth_answer": "Direct answer containing Catppuccin Mocha.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_118",
+      "scenario": "S6_NOISE",
+      "question": "What watch do I use for running?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0034",
+        "mem_0074",
+        "mem_0054",
+        "mem_0114",
+        "mem_0094"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.59,
+      "retrieved_tokens": 106,
+      "total_context_tokens": 152,
+      "generated_answer": " Based on your previous statements: I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 8) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 48) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 28) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 88) Also, I wear a Garmin Forerunner 265 watch to track running workouts. (Note reference 68)",
+      "ground_truth_answer": "Direct answer containing Garmin Forerunner.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_119",
+      "scenario": "S6_NOISE",
+      "question": "What shell do I use in my terminal?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0016",
+        "mem_0024",
+        "mem_0010",
+        "mem_0087",
+        "mem_0067"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 14.97,
+      "retrieved_tokens": 89,
+      "total_context_tokens": 136,
+      "generated_answer": " Based on your previous statements: I use Sony WH-1000XM5 headphones for noise cancellation while working. Also, My interactive terminal shell is Zsh configured with Starship prompt. Also, In VS Code and Neovim, I always use the Catppuccin Mocha color theme. Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 61) Also, I use Alacritty as my primary GPU-accelerated terminal emulator. (Note reference 41)",
+      "ground_truth_answer": "Direct answer containing Zsh.",
+      "answer_correctness": 1.0
+    },
+    {
+      "probe_id": "probe_120",
+      "scenario": "S6_NOISE",
+      "question": "What cloud provider does my team deploy to?",
+      "expected_memory_ids": [],
+      "retrieved_ids": [
+        "mem_0015",
+        "mem_0055",
+        "mem_0075",
+        "mem_0115",
+        "mem_0095"
+      ],
+      "outdated_memory_ids": [],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.0,
+      "irrelevant_rate": 0.0,
+      "outdated_rate": 0.0,
+      "has_conflicting_pairs": false,
+      "contradiction_injected": false,
+      "retrieval_latency_ms": 16.51,
+      "retrieved_tokens": 114,
+      "total_context_tokens": 162,
+      "generated_answer": " Based on your previous statements: For cloud infrastructure, our team uses GCP (Google Cloud Platform) with Terraform. Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 29) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 49) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 89) Also, When I drink tea in the afternoon, I choose Japanese Sencha green tea. (Note reference 69)",
+      "ground_truth_answer": "Direct answer containing GCP.",
+      "answer_correctness": 1.0
+    }
+  ],
+  "system_evaluated": "Naive Baseline (SQLite + Vector Cosine Top-K)",
+  "top_k": 5,
+  "total_memories_stored": 600
+}

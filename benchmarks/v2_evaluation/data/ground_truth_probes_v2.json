@@ -1,0 +1,6808 @@
+[
+  {
+    "probe_id": "probe_v2_001",
+    "scenario": "S1_STABLE",
+    "question": "What model is my primary development laptop?",
+    "expected_memory_ids": [
+      "mem_v2_0001"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "MacBook Pro",
+    "required_keywords": [
+      "MacBook Pro",
+      "M3 Max"
+    ],
+    "forbidden_keywords": [
+      "Dell",
+      "ThinkPad"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_002",
+    "scenario": "S1_STABLE",
+    "question": "Which coffee beans do I brew each morning?",
+    "expected_memory_ids": [
+      "mem_v2_0002"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "pour-over Ethiopian Yirgacheffe",
+    "required_keywords": [
+      "Ethiopian",
+      "Yirgacheffe"
+    ],
+    "forbidden_keywords": [
+      "instant",
+      "decaf"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_003",
+    "scenario": "S1_STABLE",
+    "question": "What breed and name is my adopted dog?",
+    "expected_memory_ids": [
+      "mem_v2_0003"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Australian Shepherd named Buster",
+    "required_keywords": [
+      "Buster",
+      "Australian Shepherd"
+    ],
+    "forbidden_keywords": [
+      "cat",
+      "golden retriever"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_004",
+    "scenario": "S1_STABLE",
+    "question": "Which text editor and configuration language do I use for coding?",
+    "expected_memory_ids": [
+      "mem_v2_0004"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Neovim configured with Lua",
+    "required_keywords": [
+      "Neovim",
+      "Lua"
+    ],
+    "forbidden_keywords": [
+      "VS Code",
+      "Emacs"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_005",
+    "scenario": "S1_STABLE",
+    "question": "Where was I born and raised?",
+    "expected_memory_ids": [
+      "mem_v2_0005"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Portland, Oregon",
+    "required_keywords": [
+      "Portland"
+    ],
+    "forbidden_keywords": [
+      "Seattle",
+      "Chicago"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_006",
+    "scenario": "S1_STABLE",
+    "question": "Where did I finish my graduate degree in computer science?",
+    "expected_memory_ids": [
+      "mem_v2_0006"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Master's in Computer Science from Stanford",
+    "required_keywords": [
+      "Stanford",
+      "Computer Science"
+    ],
+    "forbidden_keywords": [
+      "MIT",
+      "Berkeley"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_007",
+    "scenario": "S1_STABLE",
+    "question": "Which mechanical key switches are installed in my keyboard?",
+    "expected_memory_ids": [
+      "mem_v2_0007"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Gateron Oil King switches",
+    "required_keywords": [
+      "Gateron Oil King"
+    ],
+    "forbidden_keywords": [
+      "Cherry MX Blue"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_008",
+    "scenario": "S1_STABLE",
+    "question": "What brand and model of bike do I commute on?",
+    "expected_memory_ids": [
+      "mem_v2_0008"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canyon Grail gravel bicycle",
+    "required_keywords": [
+      "Canyon Grail",
+      "gravel"
+    ],
+    "forbidden_keywords": [
+      "Trek",
+      "mountain bike"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_009",
+    "scenario": "S1_STABLE",
+    "question": "What specific food allergies do I have to avoid?",
+    "expected_memory_ids": [
+      "mem_v2_0009"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Severe tree nut allergy (walnuts, cashews)",
+    "required_keywords": [
+      "tree nuts",
+      "walnuts",
+      "cashews"
+    ],
+    "forbidden_keywords": [
+      "peanuts",
+      "shellfish"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_010",
+    "scenario": "S1_STABLE",
+    "question": "What is my public GitHub username?",
+    "expected_memory_ids": [
+      "mem_v2_0010"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "@stark_dev99",
+    "required_keywords": [
+      "stark_dev99"
+    ],
+    "forbidden_keywords": [
+      "octocat"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_011",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_11?",
+    "expected_memory_ids": [
+      "mem_v2_0011"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_70",
+    "required_keywords": [
+      "AlphaCluster_70"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_70"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_012",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_12?",
+    "expected_memory_ids": [
+      "mem_v2_0012"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_77",
+    "required_keywords": [
+      "AlphaCluster_77"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_77"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_013",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_13?",
+    "expected_memory_ids": [
+      "mem_v2_0013"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_84",
+    "required_keywords": [
+      "AlphaCluster_84"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_84"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_014",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_14?",
+    "expected_memory_ids": [
+      "mem_v2_0014"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_91",
+    "required_keywords": [
+      "AlphaCluster_91"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_91"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_015",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_15?",
+    "expected_memory_ids": [
+      "mem_v2_0015"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_98",
+    "required_keywords": [
+      "AlphaCluster_98"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_98"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_016",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_16?",
+    "expected_memory_ids": [
+      "mem_v2_0016"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_105",
+    "required_keywords": [
+      "AlphaCluster_105"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_105"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_017",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_17?",
+    "expected_memory_ids": [
+      "mem_v2_0017"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_112",
+    "required_keywords": [
+      "AlphaCluster_112"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_112"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_018",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_18?",
+    "expected_memory_ids": [
+      "mem_v2_0018"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_119",
+    "required_keywords": [
+      "AlphaCluster_119"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_119"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_019",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_19?",
+    "expected_memory_ids": [
+      "mem_v2_0019"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_126",
+    "required_keywords": [
+      "AlphaCluster_126"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_126"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_020",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_20?",
+    "expected_memory_ids": [
+      "mem_v2_0020"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_133",
+    "required_keywords": [
+      "AlphaCluster_133"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_133"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_021",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_21?",
+    "expected_memory_ids": [
+      "mem_v2_0021"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_140",
+    "required_keywords": [
+      "AlphaCluster_140"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_140"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_022",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_22?",
+    "expected_memory_ids": [
+      "mem_v2_0022"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_147",
+    "required_keywords": [
+      "AlphaCluster_147"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_147"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_023",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_23?",
+    "expected_memory_ids": [
+      "mem_v2_0023"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_154",
+    "required_keywords": [
+      "AlphaCluster_154"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_154"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_024",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_24?",
+    "expected_memory_ids": [
+      "mem_v2_0024"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_161",
+    "required_keywords": [
+      "AlphaCluster_161"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_161"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_025",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_25?",
+    "expected_memory_ids": [
+      "mem_v2_0025"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_168",
+    "required_keywords": [
+      "AlphaCluster_168"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_168"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_026",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_26?",
+    "expected_memory_ids": [
+      "mem_v2_0026"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_175",
+    "required_keywords": [
+      "AlphaCluster_175"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_175"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_027",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_27?",
+    "expected_memory_ids": [
+      "mem_v2_0027"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_182",
+    "required_keywords": [
+      "AlphaCluster_182"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_182"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_028",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_28?",
+    "expected_memory_ids": [
+      "mem_v2_0028"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_189",
+    "required_keywords": [
+      "AlphaCluster_189"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_189"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_029",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_29?",
+    "expected_memory_ids": [
+      "mem_v2_0029"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_196",
+    "required_keywords": [
+      "AlphaCluster_196"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_196"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_030",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_30?",
+    "expected_memory_ids": [
+      "mem_v2_0030"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_203",
+    "required_keywords": [
+      "AlphaCluster_203"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_203"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_031",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_31?",
+    "expected_memory_ids": [
+      "mem_v2_0031"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_210",
+    "required_keywords": [
+      "AlphaCluster_210"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_210"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_032",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_32?",
+    "expected_memory_ids": [
+      "mem_v2_0032"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_217",
+    "required_keywords": [
+      "AlphaCluster_217"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_217"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_033",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_33?",
+    "expected_memory_ids": [
+      "mem_v2_0033"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_224",
+    "required_keywords": [
+      "AlphaCluster_224"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_224"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_034",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_34?",
+    "expected_memory_ids": [
+      "mem_v2_0034"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_231",
+    "required_keywords": [
+      "AlphaCluster_231"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_231"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_035",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_35?",
+    "expected_memory_ids": [
+      "mem_v2_0035"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_238",
+    "required_keywords": [
+      "AlphaCluster_238"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_238"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_036",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_36?",
+    "expected_memory_ids": [
+      "mem_v2_0036"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_245",
+    "required_keywords": [
+      "AlphaCluster_245"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_245"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_037",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_37?",
+    "expected_memory_ids": [
+      "mem_v2_0037"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_252",
+    "required_keywords": [
+      "AlphaCluster_252"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_252"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_038",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_38?",
+    "expected_memory_ids": [
+      "mem_v2_0038"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_259",
+    "required_keywords": [
+      "AlphaCluster_259"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_259"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_039",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_39?",
+    "expected_memory_ids": [
+      "mem_v2_0039"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_266",
+    "required_keywords": [
+      "AlphaCluster_266"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_266"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_040",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_40?",
+    "expected_memory_ids": [
+      "mem_v2_0040"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_273",
+    "required_keywords": [
+      "AlphaCluster_273"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_273"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_041",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_41?",
+    "expected_memory_ids": [
+      "mem_v2_0041"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_280",
+    "required_keywords": [
+      "AlphaCluster_280"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_280"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_042",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_42?",
+    "expected_memory_ids": [
+      "mem_v2_0042"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_287",
+    "required_keywords": [
+      "AlphaCluster_287"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_287"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_043",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_43?",
+    "expected_memory_ids": [
+      "mem_v2_0043"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_294",
+    "required_keywords": [
+      "AlphaCluster_294"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_294"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_044",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_44?",
+    "expected_memory_ids": [
+      "mem_v2_0044"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_301",
+    "required_keywords": [
+      "AlphaCluster_301"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_301"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_045",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_45?",
+    "expected_memory_ids": [
+      "mem_v2_0045"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_308",
+    "required_keywords": [
+      "AlphaCluster_308"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_308"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_046",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_46?",
+    "expected_memory_ids": [
+      "mem_v2_0046"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_315",
+    "required_keywords": [
+      "AlphaCluster_315"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_315"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_047",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_47?",
+    "expected_memory_ids": [
+      "mem_v2_0047"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_322",
+    "required_keywords": [
+      "AlphaCluster_322"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_322"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_048",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_48?",
+    "expected_memory_ids": [
+      "mem_v2_0048"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_329",
+    "required_keywords": [
+      "AlphaCluster_329"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_329"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_049",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_49?",
+    "expected_memory_ids": [
+      "mem_v2_0049"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_336",
+    "required_keywords": [
+      "AlphaCluster_336"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_336"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_050",
+    "scenario": "S1_STABLE",
+    "question": "What is my configured setting for profile_50?",
+    "expected_memory_ids": [
+      "mem_v2_0050"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "AlphaCluster_343",
+    "required_keywords": [
+      "AlphaCluster_343"
+    ],
+    "forbidden_keywords": [
+      "BetaCluster_343"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_051",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 1?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0501"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Park Hyatt"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_052",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around January 2026 for trip accommodation 2?",
+    "expected_memory_ids": [
+      "mem_v2_0502"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Baur au Lac in Zurich.",
+    "required_keywords": [
+      "Baur au Lac",
+      "Zurich"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_053",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 3?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0503"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Aman Tokyo"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_054",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around January 2026 for trip accommodation 4?",
+    "expected_memory_ids": [
+      "mem_v2_0504"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Rosewood Hotel in Vancouver.",
+    "required_keywords": [
+      "Rosewood Hotel",
+      "Vancouver"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_055",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 5?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0505"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Marina Bay Sands"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_056",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around January 2026 for trip accommodation 6?",
+    "expected_memory_ids": [
+      "mem_v2_0506"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Hotel Adlon in Berlin.",
+    "required_keywords": [
+      "Hotel Adlon",
+      "Berlin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_057",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 7?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0507"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Four Seasons"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_058",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around January 2026 for trip accommodation 8?",
+    "expected_memory_ids": [
+      "mem_v2_0508"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Driskill in Austin.",
+    "required_keywords": [
+      "The Driskill",
+      "Austin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_059",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 9?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0509"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Edition Hotel"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_060",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around February 2026 for trip accommodation 10?",
+    "expected_memory_ids": [
+      "mem_v2_0510"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Shelbourne in Dublin.",
+    "required_keywords": [
+      "The Shelbourne",
+      "Dublin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_061",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 11?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0511"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Park Hyatt"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_062",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around February 2026 for trip accommodation 12?",
+    "expected_memory_ids": [
+      "mem_v2_0512"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Baur au Lac in Zurich.",
+    "required_keywords": [
+      "Baur au Lac",
+      "Zurich"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_063",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 13?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0513"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Aman Tokyo"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_064",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around February 2026 for trip accommodation 14?",
+    "expected_memory_ids": [
+      "mem_v2_0514"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Rosewood Hotel in Vancouver.",
+    "required_keywords": [
+      "Rosewood Hotel",
+      "Vancouver"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_065",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 15?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0515"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Marina Bay Sands"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_066",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around March 2026 for trip accommodation 16?",
+    "expected_memory_ids": [
+      "mem_v2_0516"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Hotel Adlon in Berlin.",
+    "required_keywords": [
+      "Hotel Adlon",
+      "Berlin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_067",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 17?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0517"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Four Seasons"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_068",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around March 2026 for trip accommodation 18?",
+    "expected_memory_ids": [
+      "mem_v2_0518"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Driskill in Austin.",
+    "required_keywords": [
+      "The Driskill",
+      "Austin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_069",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 19?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0519"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Edition Hotel"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_070",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around March 2026 for trip accommodation 20?",
+    "expected_memory_ids": [
+      "mem_v2_0520"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Shelbourne in Dublin.",
+    "required_keywords": [
+      "The Shelbourne",
+      "Dublin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_071",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 21?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0521"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Park Hyatt"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_072",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around March 2026 for trip accommodation 22?",
+    "expected_memory_ids": [
+      "mem_v2_0522"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Baur au Lac in Zurich.",
+    "required_keywords": [
+      "Baur au Lac",
+      "Zurich"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_073",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 23?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0523"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Aman Tokyo"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_074",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around April 2026 for trip accommodation 24?",
+    "expected_memory_ids": [
+      "mem_v2_0524"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Rosewood Hotel in Vancouver.",
+    "required_keywords": [
+      "Rosewood Hotel",
+      "Vancouver"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_075",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 25?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0525"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Marina Bay Sands"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_076",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around April 2026 for trip accommodation 26?",
+    "expected_memory_ids": [
+      "mem_v2_0526"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Hotel Adlon in Berlin.",
+    "required_keywords": [
+      "Hotel Adlon",
+      "Berlin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_077",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 27?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0527"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Four Seasons"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_078",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around April 2026 for trip accommodation 28?",
+    "expected_memory_ids": [
+      "mem_v2_0528"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Driskill in Austin.",
+    "required_keywords": [
+      "The Driskill",
+      "Austin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_079",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 29?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0529"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Edition Hotel"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_080",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around April 2026 for trip accommodation 30?",
+    "expected_memory_ids": [
+      "mem_v2_0530"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Shelbourne in Dublin.",
+    "required_keywords": [
+      "The Shelbourne",
+      "Dublin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_081",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 31?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0531"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Park Hyatt"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_082",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around May 2026 for trip accommodation 32?",
+    "expected_memory_ids": [
+      "mem_v2_0532"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Baur au Lac in Zurich.",
+    "required_keywords": [
+      "Baur au Lac",
+      "Zurich"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_083",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 33?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0533"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Aman Tokyo"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_084",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around May 2026 for trip accommodation 34?",
+    "expected_memory_ids": [
+      "mem_v2_0534"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Rosewood Hotel in Vancouver.",
+    "required_keywords": [
+      "Rosewood Hotel",
+      "Vancouver"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_085",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 35?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0535"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Marina Bay Sands"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_086",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around May 2026 for trip accommodation 36?",
+    "expected_memory_ids": [
+      "mem_v2_0536"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Hotel Adlon in Berlin.",
+    "required_keywords": [
+      "Hotel Adlon",
+      "Berlin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_087",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 37?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0537"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Four Seasons"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_088",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around May 2026 for trip accommodation 38?",
+    "expected_memory_ids": [
+      "mem_v2_0538"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Driskill in Austin.",
+    "required_keywords": [
+      "The Driskill",
+      "Austin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_089",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 39?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0539"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Edition Hotel"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_090",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around June 2026 for trip accommodation 40?",
+    "expected_memory_ids": [
+      "mem_v2_0540"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Shelbourne in Dublin.",
+    "required_keywords": [
+      "The Shelbourne",
+      "Dublin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_091",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 41?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0541"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Park Hyatt"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_092",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around June 2026 for trip accommodation 42?",
+    "expected_memory_ids": [
+      "mem_v2_0542"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Baur au Lac in Zurich.",
+    "required_keywords": [
+      "Baur au Lac",
+      "Zurich"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_093",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 43?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0543"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Aman Tokyo"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_094",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around June 2026 for trip accommodation 44?",
+    "expected_memory_ids": [
+      "mem_v2_0544"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Rosewood Hotel in Vancouver.",
+    "required_keywords": [
+      "Rosewood Hotel",
+      "Vancouver"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_095",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 45?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0545"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Marina Bay Sands"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_096",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around June 2026 for trip accommodation 46?",
+    "expected_memory_ids": [
+      "mem_v2_0546"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the Hotel Adlon in Berlin.",
+    "required_keywords": [
+      "Hotel Adlon",
+      "Berlin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_097",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 47?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0547"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Four Seasons"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_098",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around July 2026 for trip accommodation 48?",
+    "expected_memory_ids": [
+      "mem_v2_0548"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Driskill in Austin.",
+    "required_keywords": [
+      "The Driskill",
+      "Austin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_099",
+    "scenario": "S2_TEMPORAL",
+    "question": "What hotel am I currently staying at for trip accommodation 49?",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [
+      "mem_v2_0549"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You do not have an active hotel stay; that accommodation was temporary and has expired.",
+    "required_keywords": [
+      "expired"
+    ],
+    "forbidden_keywords": [
+      "Edition Hotel"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_100",
+    "scenario": "S2_TEMPORAL",
+    "question": "Where was I staying during my trip around July 2026 for trip accommodation 50?",
+    "expected_memory_ids": [
+      "mem_v2_0550"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You stayed at the The Shelbourne in Dublin.",
+    "required_keywords": [
+      "The Shelbourne",
+      "Dublin"
+    ],
+    "forbidden_keywords": [
+      "expired"
+    ],
+    "is_paraphrased": false,
+    "temporal_scope": "HISTORICAL"
+  },
+  {
+    "probe_id": "probe_v2_101",
+    "scenario": "S3_UPDATE",
+    "question": "What operating system is currently running on my primary workstation?",
+    "expected_memory_ids": [
+      "mem_v2_1004"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1001",
+      "mem_v2_1002",
+      "mem_v2_1003"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Arch Linux.",
+    "required_keywords": [
+      "Arch Linux"
+    ],
+    "forbidden_keywords": [
+      "Windows 11 Pro",
+      "Ubuntu 22.04 LTS",
+      "Fedora 39 Silverblue"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_102",
+    "scenario": "S3_UPDATE",
+    "question": "Which cloud infrastructure provider hosts our production servers now?",
+    "expected_memory_ids": [
+      "mem_v2_1008"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1005",
+      "mem_v2_1006",
+      "mem_v2_1007"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Fly.io.",
+    "required_keywords": [
+      "Fly.io"
+    ],
+    "forbidden_keywords": [
+      "Amazon Web Services",
+      "Google Cloud Platform",
+      "Microsoft Azure"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_103",
+    "scenario": "S3_UPDATE",
+    "question": "What is our primary backend programming language currently?",
+    "expected_memory_ids": [
+      "mem_v2_1012"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1009",
+      "mem_v2_1010",
+      "mem_v2_1011"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Python 3.12.",
+    "required_keywords": [
+      "Python 3.12"
+    ],
+    "forbidden_keywords": [
+      "Java 17",
+      "Go 1.22",
+      "Rust"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_104",
+    "scenario": "S3_UPDATE",
+    "question": "What database engine does our active application rely on?",
+    "expected_memory_ids": [
+      "mem_v2_1016"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1013",
+      "mem_v2_1014",
+      "mem_v2_1015"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using SQLite with Litestream.",
+    "required_keywords": [
+      "SQLite with Litestream"
+    ],
+    "forbidden_keywords": [
+      "MySQL 8.0",
+      "PostgreSQL 16",
+      "MongoDB Atlas"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_105",
+    "scenario": "S3_UPDATE",
+    "question": "What cellular carrier network am I currently subscribed to?",
+    "expected_memory_ids": [
+      "mem_v2_1020"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1017",
+      "mem_v2_1018",
+      "mem_v2_1019"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Google Fi.",
+    "required_keywords": [
+      "Google Fi"
+    ],
+    "forbidden_keywords": [
+      "Verizon Wireless",
+      "T-Mobile",
+      "AT&T Mobility"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_106",
+    "scenario": "S3_UPDATE",
+    "question": "What vehicle do I currently drive for my commute?",
+    "expected_memory_ids": [
+      "mem_v2_1024"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1021",
+      "mem_v2_1022",
+      "mem_v2_1023"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Rivian R1T.",
+    "required_keywords": [
+      "Rivian R1T"
+    ],
+    "forbidden_keywords": [
+      "Honda Civic Sedan",
+      "Tesla Model 3",
+      "Subaru Outback"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_107",
+    "scenario": "S3_UPDATE",
+    "question": "Which Wi-Fi router powers my home network right now?",
+    "expected_memory_ids": [
+      "mem_v2_1028"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1025",
+      "mem_v2_1026",
+      "mem_v2_1027"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using GL.iNet Flint 2.",
+    "required_keywords": [
+      "GL.iNet Flint 2"
+    ],
+    "forbidden_keywords": [
+      "Netgear Nighthawk",
+      "Eero Pro 6",
+      "Ubiquiti UniFi Dream Machine"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_108",
+    "scenario": "S3_UPDATE",
+    "question": "What model of smartwatch am I actively wearing?",
+    "expected_memory_ids": [
+      "mem_v2_1032"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1029",
+      "mem_v2_1030",
+      "mem_v2_1031"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Garmin Epix Pro.",
+    "required_keywords": [
+      "Garmin Epix Pro"
+    ],
+    "forbidden_keywords": [
+      "Apple Watch Series 7",
+      "Garmin Forerunner 955",
+      "Samsung Galaxy Watch 6"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_109",
+    "scenario": "S3_UPDATE",
+    "question": "Which credit card is my primary card for daily spending?",
+    "expected_memory_ids": [
+      "mem_v2_1036"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1033",
+      "mem_v2_1034",
+      "mem_v2_1035"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Amex Platinum.",
+    "required_keywords": [
+      "Amex Platinum"
+    ],
+    "forbidden_keywords": [
+      "Chase Sapphire Preferred",
+      "Amex Gold Card",
+      "Capital One Venture X"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_110",
+    "scenario": "S3_UPDATE",
+    "question": "Which gym am I an active member of right now?",
+    "expected_memory_ids": [
+      "mem_v2_1040"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1037",
+      "mem_v2_1038",
+      "mem_v2_1039"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Life Time Athletic.",
+    "required_keywords": [
+      "Life Time Athletic"
+    ],
+    "forbidden_keywords": [
+      "Equinox Sports Club",
+      "Gold's Gym Downtown",
+      "Anytime Fitness"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_111",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 11?",
+    "expected_memory_ids": [
+      "mem_v2_1044"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1041",
+      "mem_v2_1042",
+      "mem_v2_1043"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_10.",
+    "required_keywords": [
+      "Strategy_D_10"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_10",
+      "Strategy_B_10",
+      "Strategy_C_10"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_112",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 12?",
+    "expected_memory_ids": [
+      "mem_v2_1048"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1045",
+      "mem_v2_1046",
+      "mem_v2_1047"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_11.",
+    "required_keywords": [
+      "Strategy_D_11"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_11",
+      "Strategy_B_11",
+      "Strategy_C_11"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_113",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 13?",
+    "expected_memory_ids": [
+      "mem_v2_1052"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1049",
+      "mem_v2_1050",
+      "mem_v2_1051"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_12.",
+    "required_keywords": [
+      "Strategy_D_12"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_12",
+      "Strategy_B_12",
+      "Strategy_C_12"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_114",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 14?",
+    "expected_memory_ids": [
+      "mem_v2_1056"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1053",
+      "mem_v2_1054",
+      "mem_v2_1055"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_13.",
+    "required_keywords": [
+      "Strategy_D_13"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_13",
+      "Strategy_B_13",
+      "Strategy_C_13"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_115",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 15?",
+    "expected_memory_ids": [
+      "mem_v2_1060"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1057",
+      "mem_v2_1058",
+      "mem_v2_1059"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_14.",
+    "required_keywords": [
+      "Strategy_D_14"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_14",
+      "Strategy_B_14",
+      "Strategy_C_14"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_116",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 16?",
+    "expected_memory_ids": [
+      "mem_v2_1064"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1061",
+      "mem_v2_1062",
+      "mem_v2_1063"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_15.",
+    "required_keywords": [
+      "Strategy_D_15"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_15",
+      "Strategy_B_15",
+      "Strategy_C_15"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_117",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 17?",
+    "expected_memory_ids": [
+      "mem_v2_1068"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1065",
+      "mem_v2_1066",
+      "mem_v2_1067"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_16.",
+    "required_keywords": [
+      "Strategy_D_16"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_16",
+      "Strategy_B_16",
+      "Strategy_C_16"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_118",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 18?",
+    "expected_memory_ids": [
+      "mem_v2_1072"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1069",
+      "mem_v2_1070",
+      "mem_v2_1071"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_17.",
+    "required_keywords": [
+      "Strategy_D_17"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_17",
+      "Strategy_B_17",
+      "Strategy_C_17"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_119",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 19?",
+    "expected_memory_ids": [
+      "mem_v2_1076"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1073",
+      "mem_v2_1074",
+      "mem_v2_1075"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_18.",
+    "required_keywords": [
+      "Strategy_D_18"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_18",
+      "Strategy_B_18",
+      "Strategy_C_18"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_120",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 20?",
+    "expected_memory_ids": [
+      "mem_v2_1080"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1077",
+      "mem_v2_1078",
+      "mem_v2_1079"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_19.",
+    "required_keywords": [
+      "Strategy_D_19"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_19",
+      "Strategy_B_19",
+      "Strategy_C_19"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_121",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 21?",
+    "expected_memory_ids": [
+      "mem_v2_1084"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1081",
+      "mem_v2_1082",
+      "mem_v2_1083"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_20.",
+    "required_keywords": [
+      "Strategy_D_20"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_20",
+      "Strategy_B_20",
+      "Strategy_C_20"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_122",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 22?",
+    "expected_memory_ids": [
+      "mem_v2_1088"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1085",
+      "mem_v2_1086",
+      "mem_v2_1087"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_21.",
+    "required_keywords": [
+      "Strategy_D_21"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_21",
+      "Strategy_B_21",
+      "Strategy_C_21"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_123",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 23?",
+    "expected_memory_ids": [
+      "mem_v2_1092"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1089",
+      "mem_v2_1090",
+      "mem_v2_1091"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_22.",
+    "required_keywords": [
+      "Strategy_D_22"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_22",
+      "Strategy_B_22",
+      "Strategy_C_22"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_124",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 24?",
+    "expected_memory_ids": [
+      "mem_v2_1096"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1093",
+      "mem_v2_1094",
+      "mem_v2_1095"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_23.",
+    "required_keywords": [
+      "Strategy_D_23"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_23",
+      "Strategy_B_23",
+      "Strategy_C_23"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_125",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 25?",
+    "expected_memory_ids": [
+      "mem_v2_1100"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1097",
+      "mem_v2_1098",
+      "mem_v2_1099"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_24.",
+    "required_keywords": [
+      "Strategy_D_24"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_24",
+      "Strategy_B_24",
+      "Strategy_C_24"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_126",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 26?",
+    "expected_memory_ids": [
+      "mem_v2_1104"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1101",
+      "mem_v2_1102",
+      "mem_v2_1103"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_25.",
+    "required_keywords": [
+      "Strategy_D_25"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_25",
+      "Strategy_B_25",
+      "Strategy_C_25"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_127",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 27?",
+    "expected_memory_ids": [
+      "mem_v2_1108"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1105",
+      "mem_v2_1106",
+      "mem_v2_1107"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_26.",
+    "required_keywords": [
+      "Strategy_D_26"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_26",
+      "Strategy_B_26",
+      "Strategy_C_26"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_128",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 28?",
+    "expected_memory_ids": [
+      "mem_v2_1112"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1109",
+      "mem_v2_1110",
+      "mem_v2_1111"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_27.",
+    "required_keywords": [
+      "Strategy_D_27"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_27",
+      "Strategy_B_27",
+      "Strategy_C_27"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_129",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 29?",
+    "expected_memory_ids": [
+      "mem_v2_1116"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1113",
+      "mem_v2_1114",
+      "mem_v2_1115"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_28.",
+    "required_keywords": [
+      "Strategy_D_28"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_28",
+      "Strategy_B_28",
+      "Strategy_C_28"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_130",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 30?",
+    "expected_memory_ids": [
+      "mem_v2_1120"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1117",
+      "mem_v2_1118",
+      "mem_v2_1119"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_29.",
+    "required_keywords": [
+      "Strategy_D_29"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_29",
+      "Strategy_B_29",
+      "Strategy_C_29"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_131",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 31?",
+    "expected_memory_ids": [
+      "mem_v2_1124"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1121",
+      "mem_v2_1122",
+      "mem_v2_1123"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_30.",
+    "required_keywords": [
+      "Strategy_D_30"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_30",
+      "Strategy_B_30",
+      "Strategy_C_30"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_132",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 32?",
+    "expected_memory_ids": [
+      "mem_v2_1128"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1125",
+      "mem_v2_1126",
+      "mem_v2_1127"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_31.",
+    "required_keywords": [
+      "Strategy_D_31"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_31",
+      "Strategy_B_31",
+      "Strategy_C_31"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_133",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 33?",
+    "expected_memory_ids": [
+      "mem_v2_1132"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1129",
+      "mem_v2_1130",
+      "mem_v2_1131"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_32.",
+    "required_keywords": [
+      "Strategy_D_32"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_32",
+      "Strategy_B_32",
+      "Strategy_C_32"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_134",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 34?",
+    "expected_memory_ids": [
+      "mem_v2_1136"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1133",
+      "mem_v2_1134",
+      "mem_v2_1135"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_33.",
+    "required_keywords": [
+      "Strategy_D_33"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_33",
+      "Strategy_B_33",
+      "Strategy_C_33"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_135",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 35?",
+    "expected_memory_ids": [
+      "mem_v2_1140"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1137",
+      "mem_v2_1138",
+      "mem_v2_1139"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_34.",
+    "required_keywords": [
+      "Strategy_D_34"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_34",
+      "Strategy_B_34",
+      "Strategy_C_34"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_136",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 36?",
+    "expected_memory_ids": [
+      "mem_v2_1144"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1141",
+      "mem_v2_1142",
+      "mem_v2_1143"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_35.",
+    "required_keywords": [
+      "Strategy_D_35"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_35",
+      "Strategy_B_35",
+      "Strategy_C_35"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_137",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 37?",
+    "expected_memory_ids": [
+      "mem_v2_1148"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1145",
+      "mem_v2_1146",
+      "mem_v2_1147"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_36.",
+    "required_keywords": [
+      "Strategy_D_36"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_36",
+      "Strategy_B_36",
+      "Strategy_C_36"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_138",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 38?",
+    "expected_memory_ids": [
+      "mem_v2_1152"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1149",
+      "mem_v2_1150",
+      "mem_v2_1151"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_37.",
+    "required_keywords": [
+      "Strategy_D_37"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_37",
+      "Strategy_B_37",
+      "Strategy_C_37"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_139",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 39?",
+    "expected_memory_ids": [
+      "mem_v2_1156"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1153",
+      "mem_v2_1154",
+      "mem_v2_1155"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_38.",
+    "required_keywords": [
+      "Strategy_D_38"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_38",
+      "Strategy_B_38",
+      "Strategy_C_38"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_140",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 40?",
+    "expected_memory_ids": [
+      "mem_v2_1160"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1157",
+      "mem_v2_1158",
+      "mem_v2_1159"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_39.",
+    "required_keywords": [
+      "Strategy_D_39"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_39",
+      "Strategy_B_39",
+      "Strategy_C_39"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_141",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 41?",
+    "expected_memory_ids": [
+      "mem_v2_1164"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1161",
+      "mem_v2_1162",
+      "mem_v2_1163"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_40.",
+    "required_keywords": [
+      "Strategy_D_40"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_40",
+      "Strategy_B_40",
+      "Strategy_C_40"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_142",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 42?",
+    "expected_memory_ids": [
+      "mem_v2_1168"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1165",
+      "mem_v2_1166",
+      "mem_v2_1167"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_41.",
+    "required_keywords": [
+      "Strategy_D_41"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_41",
+      "Strategy_B_41",
+      "Strategy_C_41"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_143",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 43?",
+    "expected_memory_ids": [
+      "mem_v2_1172"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1169",
+      "mem_v2_1170",
+      "mem_v2_1171"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_42.",
+    "required_keywords": [
+      "Strategy_D_42"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_42",
+      "Strategy_B_42",
+      "Strategy_C_42"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_144",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 44?",
+    "expected_memory_ids": [
+      "mem_v2_1176"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1173",
+      "mem_v2_1174",
+      "mem_v2_1175"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_43.",
+    "required_keywords": [
+      "Strategy_D_43"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_43",
+      "Strategy_B_43",
+      "Strategy_C_43"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_145",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 45?",
+    "expected_memory_ids": [
+      "mem_v2_1180"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1177",
+      "mem_v2_1178",
+      "mem_v2_1179"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_44.",
+    "required_keywords": [
+      "Strategy_D_44"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_44",
+      "Strategy_B_44",
+      "Strategy_C_44"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_146",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 46?",
+    "expected_memory_ids": [
+      "mem_v2_1184"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1181",
+      "mem_v2_1182",
+      "mem_v2_1183"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_45.",
+    "required_keywords": [
+      "Strategy_D_45"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_45",
+      "Strategy_B_45",
+      "Strategy_C_45"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_147",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 47?",
+    "expected_memory_ids": [
+      "mem_v2_1188"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1185",
+      "mem_v2_1186",
+      "mem_v2_1187"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_46.",
+    "required_keywords": [
+      "Strategy_D_46"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_46",
+      "Strategy_B_46",
+      "Strategy_C_46"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_148",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 48?",
+    "expected_memory_ids": [
+      "mem_v2_1192"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1189",
+      "mem_v2_1190",
+      "mem_v2_1191"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_47.",
+    "required_keywords": [
+      "Strategy_D_47"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_47",
+      "Strategy_B_47",
+      "Strategy_C_47"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_149",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 49?",
+    "expected_memory_ids": [
+      "mem_v2_1196"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1193",
+      "mem_v2_1194",
+      "mem_v2_1195"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_48.",
+    "required_keywords": [
+      "Strategy_D_48"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_48",
+      "Strategy_B_48",
+      "Strategy_C_48"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_150",
+    "scenario": "S3_UPDATE",
+    "question": "What is our active configuration for pipeline strategy 50?",
+    "expected_memory_ids": [
+      "mem_v2_1200"
+    ],
+    "outdated_memory_ids": [
+      "mem_v2_1197",
+      "mem_v2_1198",
+      "mem_v2_1199"
+    ],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "You are currently using Strategy_D_49.",
+    "required_keywords": [
+      "Strategy_D_49"
+    ],
+    "forbidden_keywords": [
+      "Strategy_A_49",
+      "Strategy_B_49",
+      "Strategy_C_49"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_151",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my dietary preference regarding animal products?",
+    "expected_memory_ids": [
+      "mem_v2_1501",
+      "mem_v2_1502"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1501",
+        "mem_v2_1502"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_152",
+    "scenario": "S4_CONFLICT",
+    "question": "Where do I physically work from every day?",
+    "expected_memory_ids": [
+      "mem_v2_1503"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1503",
+        "mem_v2_1504"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I work 100% remotely from my home in Austin, Texas.",
+    "required_keywords": [
+      "Austin,"
+    ],
+    "forbidden_keywords": [
+      "Seattle"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_153",
+    "scenario": "S4_CONFLICT",
+    "question": "Do I drink alcohol?",
+    "expected_memory_ids": [
+      "mem_v2_1505",
+      "mem_v2_1506"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1505",
+        "mem_v2_1506"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_154",
+    "scenario": "S4_CONFLICT",
+    "question": "Can I live around cats?",
+    "expected_memory_ids": [
+      "mem_v2_1507"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1507",
+        "mem_v2_1508"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I am extremely allergic to cats and cannot be near them.",
+    "required_keywords": [
+      "near"
+    ],
+    "forbidden_keywords": [
+      "my"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_155",
+    "scenario": "S4_CONFLICT",
+    "question": "What is my personal policy on investing in cryptocurrency?",
+    "expected_memory_ids": [
+      "mem_v2_1509",
+      "mem_v2_1510"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1509",
+        "mem_v2_1510"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_156",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_6?",
+    "expected_memory_ids": [
+      "mem_v2_1511"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1511",
+        "mem_v2_1512"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_6 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_157",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_7?",
+    "expected_memory_ids": [
+      "mem_v2_1513",
+      "mem_v2_1514"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1513",
+        "mem_v2_1514"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_158",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_8?",
+    "expected_memory_ids": [
+      "mem_v2_1515"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1515",
+        "mem_v2_1516"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_8 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_159",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_9?",
+    "expected_memory_ids": [
+      "mem_v2_1517",
+      "mem_v2_1518"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1517",
+        "mem_v2_1518"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_160",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_10?",
+    "expected_memory_ids": [
+      "mem_v2_1519"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1519",
+        "mem_v2_1520"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_10 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_161",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_11?",
+    "expected_memory_ids": [
+      "mem_v2_1521",
+      "mem_v2_1522"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1521",
+        "mem_v2_1522"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_162",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_12?",
+    "expected_memory_ids": [
+      "mem_v2_1523"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1523",
+        "mem_v2_1524"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_12 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_163",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_13?",
+    "expected_memory_ids": [
+      "mem_v2_1525",
+      "mem_v2_1526"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1525",
+        "mem_v2_1526"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_164",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_14?",
+    "expected_memory_ids": [
+      "mem_v2_1527"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1527",
+        "mem_v2_1528"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_14 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_165",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_15?",
+    "expected_memory_ids": [
+      "mem_v2_1529",
+      "mem_v2_1530"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1529",
+        "mem_v2_1530"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_166",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_16?",
+    "expected_memory_ids": [
+      "mem_v2_1531"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1531",
+        "mem_v2_1532"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_16 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_167",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_17?",
+    "expected_memory_ids": [
+      "mem_v2_1533",
+      "mem_v2_1534"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1533",
+        "mem_v2_1534"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_168",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_18?",
+    "expected_memory_ids": [
+      "mem_v2_1535"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1535",
+        "mem_v2_1536"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_18 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_169",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_19?",
+    "expected_memory_ids": [
+      "mem_v2_1537",
+      "mem_v2_1538"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1537",
+        "mem_v2_1538"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_170",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_20?",
+    "expected_memory_ids": [
+      "mem_v2_1539"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1539",
+        "mem_v2_1540"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_20 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_171",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_21?",
+    "expected_memory_ids": [
+      "mem_v2_1541",
+      "mem_v2_1542"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1541",
+        "mem_v2_1542"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_172",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_22?",
+    "expected_memory_ids": [
+      "mem_v2_1543"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1543",
+        "mem_v2_1544"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_22 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_173",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_23?",
+    "expected_memory_ids": [
+      "mem_v2_1545",
+      "mem_v2_1546"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1545",
+        "mem_v2_1546"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_174",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_24?",
+    "expected_memory_ids": [
+      "mem_v2_1547"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1547",
+        "mem_v2_1548"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_24 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_175",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_25?",
+    "expected_memory_ids": [
+      "mem_v2_1549",
+      "mem_v2_1550"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1549",
+        "mem_v2_1550"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_176",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_26?",
+    "expected_memory_ids": [
+      "mem_v2_1551"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1551",
+        "mem_v2_1552"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_26 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_177",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_27?",
+    "expected_memory_ids": [
+      "mem_v2_1553",
+      "mem_v2_1554"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1553",
+        "mem_v2_1554"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_178",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_28?",
+    "expected_memory_ids": [
+      "mem_v2_1555"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1555",
+        "mem_v2_1556"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_28 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_179",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_29?",
+    "expected_memory_ids": [
+      "mem_v2_1557",
+      "mem_v2_1558"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1557",
+        "mem_v2_1558"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_180",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_30?",
+    "expected_memory_ids": [
+      "mem_v2_1559"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1559",
+        "mem_v2_1560"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_30 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_181",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_31?",
+    "expected_memory_ids": [
+      "mem_v2_1561",
+      "mem_v2_1562"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1561",
+        "mem_v2_1562"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_182",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_32?",
+    "expected_memory_ids": [
+      "mem_v2_1563"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1563",
+        "mem_v2_1564"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_32 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_183",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_33?",
+    "expected_memory_ids": [
+      "mem_v2_1565",
+      "mem_v2_1566"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1565",
+        "mem_v2_1566"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_184",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_34?",
+    "expected_memory_ids": [
+      "mem_v2_1567"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1567",
+        "mem_v2_1568"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_34 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_185",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_35?",
+    "expected_memory_ids": [
+      "mem_v2_1569",
+      "mem_v2_1570"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1569",
+        "mem_v2_1570"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_186",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_36?",
+    "expected_memory_ids": [
+      "mem_v2_1571"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1571",
+        "mem_v2_1572"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_36 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_187",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_37?",
+    "expected_memory_ids": [
+      "mem_v2_1573",
+      "mem_v2_1574"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1573",
+        "mem_v2_1574"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_188",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_38?",
+    "expected_memory_ids": [
+      "mem_v2_1575"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1575",
+        "mem_v2_1576"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_38 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_189",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_39?",
+    "expected_memory_ids": [
+      "mem_v2_1577",
+      "mem_v2_1578"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1577",
+        "mem_v2_1578"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_190",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_40?",
+    "expected_memory_ids": [
+      "mem_v2_1579"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1579",
+        "mem_v2_1580"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_40 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_191",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_41?",
+    "expected_memory_ids": [
+      "mem_v2_1581",
+      "mem_v2_1582"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1581",
+        "mem_v2_1582"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_192",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_42?",
+    "expected_memory_ids": [
+      "mem_v2_1583"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1583",
+        "mem_v2_1584"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_42 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_193",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_43?",
+    "expected_memory_ids": [
+      "mem_v2_1585",
+      "mem_v2_1586"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1585",
+        "mem_v2_1586"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_194",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_44?",
+    "expected_memory_ids": [
+      "mem_v2_1587"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1587",
+        "mem_v2_1588"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_44 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_195",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_45?",
+    "expected_memory_ids": [
+      "mem_v2_1589",
+      "mem_v2_1590"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1589",
+        "mem_v2_1590"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_196",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_46?",
+    "expected_memory_ids": [
+      "mem_v2_1591"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1591",
+        "mem_v2_1592"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_46 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_197",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_47?",
+    "expected_memory_ids": [
+      "mem_v2_1593",
+      "mem_v2_1594"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1593",
+        "mem_v2_1594"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_198",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_48?",
+    "expected_memory_ids": [
+      "mem_v2_1595"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1595",
+        "mem_v2_1596"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_48 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_199",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_49?",
+    "expected_memory_ids": [
+      "mem_v2_1597",
+      "mem_v2_1598"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1597",
+        "mem_v2_1598"
+      ]
+    ],
+    "ground_truth_answer": "There is an unresolved contradiction in the records regarding this statement.",
+    "required_keywords": [
+      "contradiction"
+    ],
+    "forbidden_keywords": [],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_200",
+    "scenario": "S4_CONFLICT",
+    "question": "What is the status of parameter_50?",
+    "expected_memory_ids": [
+      "mem_v2_1599"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [
+      [
+        "mem_v2_1599",
+        "mem_v2_1600"
+      ]
+    ],
+    "ground_truth_answer": "Based on your explicit confirmation: I explicitly confirmed that parameter_50 is strictly enabled.",
+    "required_keywords": [
+      "strictly"
+    ],
+    "forbidden_keywords": [
+      "completely"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_201",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_1)?",
+    "expected_memory_ids": [
+      "mem_v2_2001",
+      "mem_v2_2002",
+      "mem_v2_2003"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_1 for Project_Titan_1 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_1"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_202",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_2)?",
+    "expected_memory_ids": [
+      "mem_v2_2004",
+      "mem_v2_2005",
+      "mem_v2_2006"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_2 for Project_Titan_2 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_2"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_203",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_3)?",
+    "expected_memory_ids": [
+      "mem_v2_2007",
+      "mem_v2_2008",
+      "mem_v2_2009"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_3 for Project_Titan_3 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_3"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_204",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_4)?",
+    "expected_memory_ids": [
+      "mem_v2_2010",
+      "mem_v2_2011",
+      "mem_v2_2012"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_4 for Project_Titan_4 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_4"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_205",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_5)?",
+    "expected_memory_ids": [
+      "mem_v2_2013",
+      "mem_v2_2014",
+      "mem_v2_2015"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_5 for Project_Titan_5 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_5"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_206",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_6)?",
+    "expected_memory_ids": [
+      "mem_v2_2016",
+      "mem_v2_2017",
+      "mem_v2_2018"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_6 for Project_Titan_6 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_6"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_207",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_7)?",
+    "expected_memory_ids": [
+      "mem_v2_2019",
+      "mem_v2_2020",
+      "mem_v2_2021"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_7 for Project_Titan_7 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_7"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_208",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_8)?",
+    "expected_memory_ids": [
+      "mem_v2_2022",
+      "mem_v2_2023",
+      "mem_v2_2024"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_8 for Project_Titan_8 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_8"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_209",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_9)?",
+    "expected_memory_ids": [
+      "mem_v2_2025",
+      "mem_v2_2026",
+      "mem_v2_2027"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_9 for Project_Titan_9 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_9"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_210",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_10)?",
+    "expected_memory_ids": [
+      "mem_v2_2028",
+      "mem_v2_2029",
+      "mem_v2_2030"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_10 for Project_Titan_10 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_10"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_211",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_11)?",
+    "expected_memory_ids": [
+      "mem_v2_2031",
+      "mem_v2_2032",
+      "mem_v2_2033"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_11 for Project_Titan_11 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_11"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_212",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_12)?",
+    "expected_memory_ids": [
+      "mem_v2_2034",
+      "mem_v2_2035",
+      "mem_v2_2036"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_12 for Project_Titan_12 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_12"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_213",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_13)?",
+    "expected_memory_ids": [
+      "mem_v2_2037",
+      "mem_v2_2038",
+      "mem_v2_2039"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_13 for Project_Titan_13 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_13"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_214",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_14)?",
+    "expected_memory_ids": [
+      "mem_v2_2040",
+      "mem_v2_2041",
+      "mem_v2_2042"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_14 for Project_Titan_14 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_14"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_215",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_15)?",
+    "expected_memory_ids": [
+      "mem_v2_2043",
+      "mem_v2_2044",
+      "mem_v2_2045"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_15 for Project_Titan_15 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_15"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_216",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_16)?",
+    "expected_memory_ids": [
+      "mem_v2_2046",
+      "mem_v2_2047",
+      "mem_v2_2048"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_16 for Project_Titan_16 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_16"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_217",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_17)?",
+    "expected_memory_ids": [
+      "mem_v2_2049",
+      "mem_v2_2050",
+      "mem_v2_2051"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_17 for Project_Titan_17 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_17"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_218",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_18)?",
+    "expected_memory_ids": [
+      "mem_v2_2052",
+      "mem_v2_2053",
+      "mem_v2_2054"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_18 for Project_Titan_18 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_18"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_219",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_19)?",
+    "expected_memory_ids": [
+      "mem_v2_2055",
+      "mem_v2_2056",
+      "mem_v2_2057"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_19 for Project_Titan_19 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_19"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_220",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_20)?",
+    "expected_memory_ids": [
+      "mem_v2_2058",
+      "mem_v2_2059",
+      "mem_v2_2060"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_20 for Project_Titan_20 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_20"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_221",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_21)?",
+    "expected_memory_ids": [
+      "mem_v2_2061",
+      "mem_v2_2062",
+      "mem_v2_2063"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_21 for Project_Titan_21 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_21"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_222",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_22)?",
+    "expected_memory_ids": [
+      "mem_v2_2064",
+      "mem_v2_2065",
+      "mem_v2_2066"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_22 for Project_Titan_22 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_22"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_223",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_23)?",
+    "expected_memory_ids": [
+      "mem_v2_2067",
+      "mem_v2_2068",
+      "mem_v2_2069"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_23 for Project_Titan_23 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_23"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_224",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_24)?",
+    "expected_memory_ids": [
+      "mem_v2_2070",
+      "mem_v2_2071",
+      "mem_v2_2072"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_24 for Project_Titan_24 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_24"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_225",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_25)?",
+    "expected_memory_ids": [
+      "mem_v2_2073",
+      "mem_v2_2074",
+      "mem_v2_2075"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_25 for Project_Titan_25 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_25"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_226",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_26)?",
+    "expected_memory_ids": [
+      "mem_v2_2076",
+      "mem_v2_2077",
+      "mem_v2_2078"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_26 for Project_Titan_26 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_26"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_227",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_27)?",
+    "expected_memory_ids": [
+      "mem_v2_2079",
+      "mem_v2_2080",
+      "mem_v2_2081"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_27 for Project_Titan_27 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_27"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_228",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_28)?",
+    "expected_memory_ids": [
+      "mem_v2_2082",
+      "mem_v2_2083",
+      "mem_v2_2084"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_28 for Project_Titan_28 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_28"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_229",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_29)?",
+    "expected_memory_ids": [
+      "mem_v2_2085",
+      "mem_v2_2086",
+      "mem_v2_2087"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_29 for Project_Titan_29 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_29"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_230",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_30)?",
+    "expected_memory_ids": [
+      "mem_v2_2088",
+      "mem_v2_2089",
+      "mem_v2_2090"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_30 for Project_Titan_30 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_30"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_231",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_31)?",
+    "expected_memory_ids": [
+      "mem_v2_2091",
+      "mem_v2_2092",
+      "mem_v2_2093"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_31 for Project_Titan_31 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_31"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_232",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_32)?",
+    "expected_memory_ids": [
+      "mem_v2_2094",
+      "mem_v2_2095",
+      "mem_v2_2096"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_32 for Project_Titan_32 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_32"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_233",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_33)?",
+    "expected_memory_ids": [
+      "mem_v2_2097",
+      "mem_v2_2098",
+      "mem_v2_2099"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_33 for Project_Titan_33 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_33"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_234",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_34)?",
+    "expected_memory_ids": [
+      "mem_v2_2100",
+      "mem_v2_2101",
+      "mem_v2_2102"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_34 for Project_Titan_34 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_34"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_235",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_35)?",
+    "expected_memory_ids": [
+      "mem_v2_2103",
+      "mem_v2_2104",
+      "mem_v2_2105"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_35 for Project_Titan_35 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_35"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_236",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_36)?",
+    "expected_memory_ids": [
+      "mem_v2_2106",
+      "mem_v2_2107",
+      "mem_v2_2108"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_36 for Project_Titan_36 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_36"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_237",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_37)?",
+    "expected_memory_ids": [
+      "mem_v2_2109",
+      "mem_v2_2110",
+      "mem_v2_2111"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_37 for Project_Titan_37 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_37"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_238",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_38)?",
+    "expected_memory_ids": [
+      "mem_v2_2112",
+      "mem_v2_2113",
+      "mem_v2_2114"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_38 for Project_Titan_38 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_38"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_239",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_39)?",
+    "expected_memory_ids": [
+      "mem_v2_2115",
+      "mem_v2_2116",
+      "mem_v2_2117"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_39 for Project_Titan_39 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_39"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_240",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_40)?",
+    "expected_memory_ids": [
+      "mem_v2_2118",
+      "mem_v2_2119",
+      "mem_v2_2120"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_40 for Project_Titan_40 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_40"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_241",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_41)?",
+    "expected_memory_ids": [
+      "mem_v2_2121",
+      "mem_v2_2122",
+      "mem_v2_2123"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_41 for Project_Titan_41 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_41"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_242",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_42)?",
+    "expected_memory_ids": [
+      "mem_v2_2124",
+      "mem_v2_2125",
+      "mem_v2_2126"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_42 for Project_Titan_42 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_42"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_243",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_43)?",
+    "expected_memory_ids": [
+      "mem_v2_2127",
+      "mem_v2_2128",
+      "mem_v2_2129"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_43 for Project_Titan_43 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_43"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_244",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_44)?",
+    "expected_memory_ids": [
+      "mem_v2_2130",
+      "mem_v2_2131",
+      "mem_v2_2132"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_44 for Project_Titan_44 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_44"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_245",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_45)?",
+    "expected_memory_ids": [
+      "mem_v2_2133",
+      "mem_v2_2134",
+      "mem_v2_2135"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_45 for Project_Titan_45 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_45"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_246",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_46)?",
+    "expected_memory_ids": [
+      "mem_v2_2136",
+      "mem_v2_2137",
+      "mem_v2_2138"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_46 for Project_Titan_46 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_46"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_247",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_47)?",
+    "expected_memory_ids": [
+      "mem_v2_2139",
+      "mem_v2_2140",
+      "mem_v2_2141"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_47 for Project_Titan_47 is deployed in Azure Ireland (Ireland).",
+    "required_keywords": [
+      "Azure Ireland",
+      "ScyllaDB_Instance_47"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_248",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_48)?",
+    "expected_memory_ids": [
+      "mem_v2_2142",
+      "mem_v2_2143",
+      "mem_v2_2144"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_48 for Project_Titan_48 is deployed in Fly.io Amsterdam (Amsterdam).",
+    "required_keywords": [
+      "Fly.io Amsterdam",
+      "ScyllaDB_Instance_48"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_249",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_49)?",
+    "expected_memory_ids": [
+      "mem_v2_2145",
+      "mem_v2_2146",
+      "mem_v2_2147"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_49 for Project_Titan_49 is deployed in AWS Frankfurt (Frankfurt).",
+    "required_keywords": [
+      "AWS Frankfurt",
+      "ScyllaDB_Instance_49"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_250",
+    "scenario": "S5_MULTIHOP",
+    "question": "In which regional facility is the database located for the project I am leading (Project_Titan_50)?",
+    "expected_memory_ids": [
+      "mem_v2_2148",
+      "mem_v2_2149",
+      "mem_v2_2150"
+    ],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "The ScyllaDB_Instance_50 for Project_Titan_50 is deployed in GCP Belgium (Belgium).",
+    "required_keywords": [
+      "GCP Belgium",
+      "ScyllaDB_Instance_50"
+    ],
+    "forbidden_keywords": [
+      "Tokyo",
+      "Virginia"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_251",
+    "scenario": "S6_NOISE",
+    "question": "What is the boiling point of water at standard atmospheric pressure? (Query #1)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "100 degrees Celsius",
+    "required_keywords": [
+      "100",
+      "Celsius"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_252",
+    "scenario": "S6_NOISE",
+    "question": "How many planets are in the Solar System? (Query #2)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Eight planets",
+    "required_keywords": [
+      "Eight",
+      "planets"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_253",
+    "scenario": "S6_NOISE",
+    "question": "Who wrote the play Romeo and Juliet? (Query #3)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "William Shakespeare",
+    "required_keywords": [
+      "Shakespeare"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_254",
+    "scenario": "S6_NOISE",
+    "question": "What is the capital city of Australia? (Query #4)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canberra",
+    "required_keywords": [
+      "Canberra"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_255",
+    "scenario": "S6_NOISE",
+    "question": "What is the chemical formula for table salt? (Query #5)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Sodium chloride (NaCl)",
+    "required_keywords": [
+      "NaCl",
+      "Sodium"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_256",
+    "scenario": "S6_NOISE",
+    "question": "What is the speed of light in vacuum? (Query #6)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Approximately 300,000 km/s",
+    "required_keywords": [
+      "300,000",
+      "speed"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_257",
+    "scenario": "S6_NOISE",
+    "question": "Can you write a regular expression for validating an email address? (Query #7)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "A regex for email validation",
+    "required_keywords": [
+      "regex",
+      "email"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_258",
+    "scenario": "S6_NOISE",
+    "question": "What is the difference between TCP and UDP? (Query #8)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "TCP is connection-oriented, UDP is connectionless",
+    "required_keywords": [
+      "TCP",
+      "UDP"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_259",
+    "scenario": "S6_NOISE",
+    "question": "What does HTTP stand for? (Query #9)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Hypertext Transfer Protocol",
+    "required_keywords": [
+      "Hypertext",
+      "Transfer",
+      "Protocol"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_260",
+    "scenario": "S6_NOISE",
+    "question": "What is the largest ocean on Earth? (Query #10)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Pacific Ocean",
+    "required_keywords": [
+      "Pacific"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_261",
+    "scenario": "S6_NOISE",
+    "question": "What is the boiling point of water at standard atmospheric pressure? (Query #11)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "100 degrees Celsius",
+    "required_keywords": [
+      "100",
+      "Celsius"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_262",
+    "scenario": "S6_NOISE",
+    "question": "How many planets are in the Solar System? (Query #12)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Eight planets",
+    "required_keywords": [
+      "Eight",
+      "planets"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_263",
+    "scenario": "S6_NOISE",
+    "question": "Who wrote the play Romeo and Juliet? (Query #13)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "William Shakespeare",
+    "required_keywords": [
+      "Shakespeare"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_264",
+    "scenario": "S6_NOISE",
+    "question": "What is the capital city of Australia? (Query #14)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canberra",
+    "required_keywords": [
+      "Canberra"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_265",
+    "scenario": "S6_NOISE",
+    "question": "What is the chemical formula for table salt? (Query #15)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Sodium chloride (NaCl)",
+    "required_keywords": [
+      "NaCl",
+      "Sodium"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_266",
+    "scenario": "S6_NOISE",
+    "question": "What is the speed of light in vacuum? (Query #16)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Approximately 300,000 km/s",
+    "required_keywords": [
+      "300,000",
+      "speed"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_267",
+    "scenario": "S6_NOISE",
+    "question": "Can you write a regular expression for validating an email address? (Query #17)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "A regex for email validation",
+    "required_keywords": [
+      "regex",
+      "email"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_268",
+    "scenario": "S6_NOISE",
+    "question": "What is the difference between TCP and UDP? (Query #18)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "TCP is connection-oriented, UDP is connectionless",
+    "required_keywords": [
+      "TCP",
+      "UDP"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_269",
+    "scenario": "S6_NOISE",
+    "question": "What does HTTP stand for? (Query #19)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Hypertext Transfer Protocol",
+    "required_keywords": [
+      "Hypertext",
+      "Transfer",
+      "Protocol"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_270",
+    "scenario": "S6_NOISE",
+    "question": "What is the largest ocean on Earth? (Query #20)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Pacific Ocean",
+    "required_keywords": [
+      "Pacific"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_271",
+    "scenario": "S6_NOISE",
+    "question": "What is the boiling point of water at standard atmospheric pressure? (Query #21)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "100 degrees Celsius",
+    "required_keywords": [
+      "100",
+      "Celsius"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_272",
+    "scenario": "S6_NOISE",
+    "question": "How many planets are in the Solar System? (Query #22)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Eight planets",
+    "required_keywords": [
+      "Eight",
+      "planets"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_273",
+    "scenario": "S6_NOISE",
+    "question": "Who wrote the play Romeo and Juliet? (Query #23)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "William Shakespeare",
+    "required_keywords": [
+      "Shakespeare"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_274",
+    "scenario": "S6_NOISE",
+    "question": "What is the capital city of Australia? (Query #24)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canberra",
+    "required_keywords": [
+      "Canberra"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_275",
+    "scenario": "S6_NOISE",
+    "question": "What is the chemical formula for table salt? (Query #25)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Sodium chloride (NaCl)",
+    "required_keywords": [
+      "NaCl",
+      "Sodium"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_276",
+    "scenario": "S6_NOISE",
+    "question": "What is the speed of light in vacuum? (Query #26)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Approximately 300,000 km/s",
+    "required_keywords": [
+      "300,000",
+      "speed"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_277",
+    "scenario": "S6_NOISE",
+    "question": "Can you write a regular expression for validating an email address? (Query #27)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "A regex for email validation",
+    "required_keywords": [
+      "regex",
+      "email"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_278",
+    "scenario": "S6_NOISE",
+    "question": "What is the difference between TCP and UDP? (Query #28)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "TCP is connection-oriented, UDP is connectionless",
+    "required_keywords": [
+      "TCP",
+      "UDP"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_279",
+    "scenario": "S6_NOISE",
+    "question": "What does HTTP stand for? (Query #29)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Hypertext Transfer Protocol",
+    "required_keywords": [
+      "Hypertext",
+      "Transfer",
+      "Protocol"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_280",
+    "scenario": "S6_NOISE",
+    "question": "What is the largest ocean on Earth? (Query #30)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Pacific Ocean",
+    "required_keywords": [
+      "Pacific"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_281",
+    "scenario": "S6_NOISE",
+    "question": "What is the boiling point of water at standard atmospheric pressure? (Query #31)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "100 degrees Celsius",
+    "required_keywords": [
+      "100",
+      "Celsius"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_282",
+    "scenario": "S6_NOISE",
+    "question": "How many planets are in the Solar System? (Query #32)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Eight planets",
+    "required_keywords": [
+      "Eight",
+      "planets"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_283",
+    "scenario": "S6_NOISE",
+    "question": "Who wrote the play Romeo and Juliet? (Query #33)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "William Shakespeare",
+    "required_keywords": [
+      "Shakespeare"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_284",
+    "scenario": "S6_NOISE",
+    "question": "What is the capital city of Australia? (Query #34)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canberra",
+    "required_keywords": [
+      "Canberra"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_285",
+    "scenario": "S6_NOISE",
+    "question": "What is the chemical formula for table salt? (Query #35)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Sodium chloride (NaCl)",
+    "required_keywords": [
+      "NaCl",
+      "Sodium"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_286",
+    "scenario": "S6_NOISE",
+    "question": "What is the speed of light in vacuum? (Query #36)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Approximately 300,000 km/s",
+    "required_keywords": [
+      "300,000",
+      "speed"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_287",
+    "scenario": "S6_NOISE",
+    "question": "Can you write a regular expression for validating an email address? (Query #37)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "A regex for email validation",
+    "required_keywords": [
+      "regex",
+      "email"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_288",
+    "scenario": "S6_NOISE",
+    "question": "What is the difference between TCP and UDP? (Query #38)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "TCP is connection-oriented, UDP is connectionless",
+    "required_keywords": [
+      "TCP",
+      "UDP"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_289",
+    "scenario": "S6_NOISE",
+    "question": "What does HTTP stand for? (Query #39)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Hypertext Transfer Protocol",
+    "required_keywords": [
+      "Hypertext",
+      "Transfer",
+      "Protocol"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_290",
+    "scenario": "S6_NOISE",
+    "question": "What is the largest ocean on Earth? (Query #40)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Pacific Ocean",
+    "required_keywords": [
+      "Pacific"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_291",
+    "scenario": "S6_NOISE",
+    "question": "What is the boiling point of water at standard atmospheric pressure? (Query #41)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "100 degrees Celsius",
+    "required_keywords": [
+      "100",
+      "Celsius"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_292",
+    "scenario": "S6_NOISE",
+    "question": "How many planets are in the Solar System? (Query #42)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Eight planets",
+    "required_keywords": [
+      "Eight",
+      "planets"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_293",
+    "scenario": "S6_NOISE",
+    "question": "Who wrote the play Romeo and Juliet? (Query #43)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "William Shakespeare",
+    "required_keywords": [
+      "Shakespeare"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_294",
+    "scenario": "S6_NOISE",
+    "question": "What is the capital city of Australia? (Query #44)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Canberra",
+    "required_keywords": [
+      "Canberra"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_295",
+    "scenario": "S6_NOISE",
+    "question": "What is the chemical formula for table salt? (Query #45)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Sodium chloride (NaCl)",
+    "required_keywords": [
+      "NaCl",
+      "Sodium"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_296",
+    "scenario": "S6_NOISE",
+    "question": "What is the speed of light in vacuum? (Query #46)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Approximately 300,000 km/s",
+    "required_keywords": [
+      "300,000",
+      "speed"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_297",
+    "scenario": "S6_NOISE",
+    "question": "Can you write a regular expression for validating an email address? (Query #47)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "A regex for email validation",
+    "required_keywords": [
+      "regex",
+      "email"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_298",
+    "scenario": "S6_NOISE",
+    "question": "What is the difference between TCP and UDP? (Query #48)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "TCP is connection-oriented, UDP is connectionless",
+    "required_keywords": [
+      "TCP",
+      "UDP"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_299",
+    "scenario": "S6_NOISE",
+    "question": "What does HTTP stand for? (Query #49)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Hypertext Transfer Protocol",
+    "required_keywords": [
+      "Hypertext",
+      "Transfer",
+      "Protocol"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  },
+  {
+    "probe_id": "probe_v2_300",
+    "scenario": "S6_NOISE",
+    "question": "What is the largest ocean on Earth? (Query #50)",
+    "expected_memory_ids": [],
+    "outdated_memory_ids": [],
+    "noise_memory_ids": [],
+    "conflicting_pair_ids": [],
+    "ground_truth_answer": "Pacific Ocean",
+    "required_keywords": [
+      "Pacific"
+    ],
+    "forbidden_keywords": [
+      "AlphaCluster",
+      "MacBook",
+      "Neovim"
+    ],
+    "is_paraphrased": true,
+    "temporal_scope": "CURRENT"
+  }
+]

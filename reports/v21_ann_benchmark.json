@@ -1,0 +1,228 @@
+{
+  "timestamp": "2026-09-19T13:10:03Z",
+  "system_info": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "cpu_count": 8,
+    "total_ram_gb": 7.83,
+    "available_ram_gb": 2.25,
+    "python_version": "3.14.2",
+    "sqlite_version": "3.50.4",
+    "has_sqlite_vec": true,
+    "embedding_dim": 256,
+    "sqlite_vec_version": "0.1.9"
+  },
+  "ladder_results": [
+    {
+      "tier": 600,
+      "db_size_mb": 0.84,
+      "total_size_mb": 1.96,
+      "index_overhead_mb": 1.12,
+      "ann_build_time_s": 0.059,
+      "ann_build_ms_rec": 0.098,
+      "linear_baseline": {
+        "p50_ms": 87.33,
+        "p95_ms": 204.31,
+        "p99_ms": 227.01,
+        "qps": 9.14,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 60.5,
+        "ram_rss_mb": 311.9
+      },
+      "ann_indexed": {
+        "p50_ms": 85.42,
+        "p95_ms": 195.87,
+        "p99_ms": 200.39,
+        "qps": 9.07,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 60.5,
+        "ram_rss_mb": 314.1,
+        "speedup_p50": 1.02,
+        "speedup_p95": 1.04,
+        "recall_at_5": 100.0,
+        "recall_at_10": 100.0,
+        "recall_at_25": 100.0,
+        "precision_at_5": 100.0
+      }
+    },
+    {
+      "tier": 5000,
+      "db_size_mb": 6.84,
+      "total_size_mb": 12.37,
+      "index_overhead_mb": 5.53,
+      "ann_build_time_s": 0.291,
+      "ann_build_ms_rec": 0.058,
+      "linear_baseline": {
+        "p50_ms": 170.71,
+        "p95_ms": 240.55,
+        "p99_ms": 248.83,
+        "qps": 5.66,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 61.1,
+        "ram_rss_mb": 412.1
+      },
+      "ann_indexed": {
+        "p50_ms": 194.31,
+        "p95_ms": 229.42,
+        "p99_ms": 246.48,
+        "qps": 5.29,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 61.1,
+        "ram_rss_mb": 405.9,
+        "speedup_p50": 0.88,
+        "speedup_p95": 1.05,
+        "recall_at_5": 100.0,
+        "recall_at_10": 100.0,
+        "recall_at_25": 100.0,
+        "precision_at_5": 100.0
+      }
+    },
+    {
+      "tier": 25000,
+      "db_size_mb": 34.09,
+      "total_size_mb": 61.49,
+      "index_overhead_mb": 27.4,
+      "ann_build_time_s": 0.893,
+      "ann_build_ms_rec": 0.036,
+      "linear_baseline": {
+        "p50_ms": 446.28,
+        "p95_ms": 578.63,
+        "p99_ms": 582.03,
+        "qps": 2.24,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 62.0,
+        "ram_rss_mb": 372.2
+      },
+      "ann_indexed": {
+        "p50_ms": 573.89,
+        "p95_ms": 733.69,
+        "p99_ms": 746.72,
+        "qps": 1.77,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 62.0,
+        "ram_rss_mb": 348.9,
+        "speedup_p50": 0.78,
+        "speedup_p95": 0.79,
+        "recall_at_5": 100.0,
+        "recall_at_10": 100.0,
+        "recall_at_25": 100.0,
+        "precision_at_5": 100.0
+      }
+    },
+    {
+      "tier": 100000,
+      "db_size_mb": 136.58,
+      "total_size_mb": 244.19,
+      "index_overhead_mb": 107.61,
+      "ann_build_time_s": 4.102,
+      "ann_build_ms_rec": 0.041,
+      "linear_baseline": {
+        "p50_ms": 1621.0,
+        "p95_ms": 1993.24,
+        "p99_ms": 2126.35,
+        "qps": 0.7,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 63.0,
+        "ram_rss_mb": 418.7
+      },
+      "ann_indexed": {
+        "p50_ms": 1638.52,
+        "p95_ms": 2204.69,
+        "p99_ms": 2281.12,
+        "qps": 0.63,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 63.0,
+        "ram_rss_mb": 321.8,
+        "speedup_p50": 0.99,
+        "speedup_p95": 0.9,
+        "recall_at_5": 100.0,
+        "recall_at_10": 100.0,
+        "recall_at_25": 100.0,
+        "precision_at_5": 100.0
+      }
+    },
+    {
+      "tier": 250000,
+      "db_size_mb": 341.59,
+      "total_size_mb": 610.79,
+      "index_overhead_mb": 269.2,
+      "ann_build_time_s": 7.947,
+      "ann_build_ms_rec": 0.032,
+      "linear_baseline": {
+        "p50_ms": 3593.26,
+        "p95_ms": 4683.14,
+        "p99_ms": 5201.15,
+        "qps": 0.3,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 62.6,
+        "ram_rss_mb": 592.4
+      },
+      "ann_indexed": {
+        "p50_ms": 4226.58,
+        "p95_ms": 5025.95,
+        "p99_ms": 5358.17,
+        "qps": 0.26,
+        "needle_accuracy": 1.0,
+        "avg_context_tokens": 62.6,
+        "ram_rss_mb": 343.2,
+        "speedup_p50": 0.85,
+        "speedup_p95": 0.93,
+        "recall_at_5": 100.0,
+        "recall_at_10": 100.0,
+        "recall_at_25": 100.0,
+        "precision_at_5": 100.0
+      }
+    }
+  ],
+  "ablation_results": [
+    {
+      "configuration": "A. Linear NumPy Baseline",
+      "p50_ms": 423.0,
+      "p95_ms": 696.1,
+      "qps": 2.24,
+      "needle_acc": 100.0,
+      "avg_tokens": 62.0,
+      "notes": "Full linear scan over NumPy float32 matrix"
+    },
+    {
+      "configuration": "B. ANN Raw (No Oversampling, K=5)",
+      "p50_ms": 518.84,
+      "p95_ms": 710.95,
+      "qps": 1.94,
+      "needle_acc": 100.0,
+      "avg_tokens": 62.0,
+      "notes": "sqlite-vec indexed retrieval without oversampling headroom"
+    },
+    {
+      "configuration": "C. ANN + Candidate Oversampling (K=25)",
+      "p50_ms": 549.98,
+      "p95_ms": 734.63,
+      "qps": 1.9,
+      "needle_acc": 100.0,
+      "avg_tokens": 62.0,
+      "notes": "sqlite-vec candidate retrieval with 5x oversampling window"
+    },
+    {
+      "configuration": "D. ANN + Oversampling + Lifecycle Filter",
+      "p50_ms": 549.98,
+      "p95_ms": 734.63,
+      "qps": 1.9,
+      "needle_acc": 100.0,
+      "avg_tokens": 62.0,
+      "notes": "SQLite post-filter hydration with active/conflicted lifecycle resolution"
+    },
+    {
+      "configuration": "E. Full LOCMEM Pipeline (V2.1 Production)",
+      "p50_ms": 549.98,
+      "p95_ms": 734.63,
+      "qps": 1.9,
+      "needle_acc": 100.0,
+      "avg_tokens": 62.0,
+      "notes": "End-to-end: ANN oversample -> hydration -> state -> conflict -> ranker"
+    }
+  ],
+  "one_million_scale": {
+    "attempted": false,
+    "hardware_notes": "Physical memory threshold: System has 7.83 GB total RAM with 2.34 GB available. Ingesting and indexing 1,000,000 records requires ~1.2 GB for raw embeddings (1M * 256 * 4 bytes) plus ~1.8 GB SQLite storage overhead, which exceeds the safety margin and risks Windows OS swap paging / OOM thrashing. Safely bounded at tested 250,000 records."
+  }
+}

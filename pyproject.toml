@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnemo"
+version = "2.1.0"
+description = "MNEMO: Local-First Persistent Memory Engine for AI Agents with Epistemic Lifecycle Management & Vector Acceleration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Bharath", email = "bharath.dev7@gmail.com" }
+]
+keywords = [
+    "memory",
+    "ai-agents",
+    "rag",
+    "vector-retrieval",
+    "sqlite-vec",
+    "llm",
+    "epistemic-logic",
+    "temporal-memory"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scikit-learn>=1.2.0",
+    "pydantic>=2.0.0",
+    "psutil>=5.9.0"
+]
+
+[project.optional-dependencies]
+ann = [
+    "sqlite-vec>=0.1.9"
+]
+local-llm = [
+    "httpx>=0.24.0"
+]
+embeddings = [
+    "sentence-transformers>=2.2.0"
+]
+gemini = [
+    "google-genai>=1.0.0"
+]
+all = [
+    "sqlite-vec>=0.1.9",
+    "httpx>=0.24.0",
+    "sentence-transformers>=2.2.0",
+    "google-genai>=1.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/bharath-dev7/MNEMO"
+Repository = "https://github.com/bharath-dev7/MNEMO.git"
+Issues = "https://github.com/bharath-dev7/MNEMO/issues"
+
+[tool.setuptools]
+packages = ["mnemo", "engine"]

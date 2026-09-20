@@ -1,0 +1,31 @@
+{
+  "evaluation_timestamp": "2026-09-19T18:01:39Z",
+  "total_samples": 500,
+  "evaluation_duration_seconds": 2.7219387000004645,
+  "gate_metrics": {
+    "overall_accuracy": 0.98,
+    "keep": {
+      "precision": 0.9655172413793104,
+      "recall": 1.0,
+      "f1": 0.9824561403508771
+    },
+    "discard": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "temporary": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923
+    },
+    "false_keep_rate": 0.0,
+    "false_discard_rate": 0.0
+  },
+  "lifecycle_transition_metrics": {
+    "update_detection_accuracy": 1.0,
+    "supersession_pointer_accuracy": 1.0,
+    "conflict_detection_accuracy": 1.0,
+    "incorrect_state_transition_rate": 0.0
+  }
+}
