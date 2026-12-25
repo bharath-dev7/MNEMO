@@ -42,6 +42,10 @@ class SQLiteMemoryStore:
             "status": [],
             "is_valid": False
         }
+        # The NumPy index is process-local. Restore it before accepting writes;
+        # otherwise a new write after restart hides all older vectors.
+        if backend == "numpy" and vector_index is None:
+            self.rebuild_vector_index()
 
     def invalidate_cache(self):
         """Invalidates the in-memory vector index cache."""
