@@ -33,6 +33,8 @@ def run_all_tests():
         except Exception as e:
             print(f"[ERROR] Failed to import {module_name}: {e}")
             traceback.print_exc()
+            failed_tests += 1
+            failures.append((module_name, "import", str(e)))
             continue
 
         test_funcs = [

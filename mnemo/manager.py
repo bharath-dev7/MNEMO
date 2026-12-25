@@ -24,6 +24,7 @@ from mnemo.conflict import ConflictDetector
 from mnemo.ranking import MemoryRanker
 from mnemo.retrieval import RetrievalEngine
 from mnemo.ingestion import IngestionPipeline
+from mnemo.embeddings import LocalDeterministicEmbedder
 
 class MemoryManager:
     def __init__(
@@ -45,6 +46,8 @@ class MemoryManager:
         enable_conflict_suppression: bool = True,
         enable_selective_retrieval: bool = True
     ):
+        if embedder is None:
+            embedder = LocalDeterministicEmbedder(dim=dim or 128)
         actual_dim = dim or getattr(embedder, "dim", 256)
         self.store = SQLiteMemoryStore(
             db_path=db_path,
@@ -138,6 +141,30 @@ class MemoryManager:
 
     def get_memory(self, memory_id: str) -> Optional[MemoryRecordV1]:
         return self.store.get_memory(memory_id)
+
+    def list_memories(self) -> List[MemoryRecordV1]:
+        return self.store.get_all()
+
+    def edit_memory(self, memory_id: str, content: str) -> MemoryRecordV1:
+        """Correct a stored record in place and refresh its search vector.
+
+        This is a correction, not a historical supersession event.
+        """
+        content = " ".join(content.split())
+        if not content:
+            raise ValueError("Memory text cannot be empty")
+        memory = self.store.get_memory(memory_id)
+        if memory is None:
+            raise KeyError(memory_id)
+        memory.content = content
+        memory.embedding = self.embedder.embed_text(content).tobytes()
+        self.store.upsert_memory(memory)
+        return memory
+
+    def delete_memory(self, memory_id: str) -> None:
+        if self.store.get_memory(memory_id) is None:
+            raise KeyError(memory_id)
+        self.store.delete_memory(memory_id)
 
     def get_status_counts(self) -> Dict[str, int]:
         return self.store.count_by_status()
