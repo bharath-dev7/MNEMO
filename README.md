@@ -4,6 +4,15 @@ MNEMO is an experimental Python memory library. It stores text in SQLite and fin
 
 The memory page lets you add, view, correct, and delete memories on your computer. It is not an AI chat. No model download is required for the page or tests.
 
+## How it works
+
+1. You add a memory, such as "My favorite language is Python."
+2. MNEMO saves the text and a numerical representation in a local SQLite database.
+3. When an application asks a question, MNEMO searches and returns potentially relevant memories.
+4. The application can include those memories in a prompt to a language model. A model connection must be set up separately.
+
+Start with the [beginner's guide](docs/MNEMO_Beginners_Guide.docx) for a detailed walkthrough and a file-by-file reference.
+
 ## Start the memory page on Windows
 
 Install Python 3.10 or later and Git, then open PowerShell:
@@ -53,3 +62,16 @@ Some optional index tests require `pip install -e ".[ann]"`. Passing tests does 
 - The `engine/` directory is a legacy parallel package; `mnemo/` is used by the page.
 
 MIT License.
+
+## With and without MNEMO
+
+This comparison describes possible behavior, not measured improvements. A baseline application may have its own memory system.
+
+| Question | Without a memory layer | With MNEMO integrated |
+| --- | --- | --- |
+| What happens to a fact from an earlier session? | The model may not receive it unless the application supplies it again. | The application can store it in SQLite and retrieve it later. |
+| What is sent with a new question? | The application might send recent chat history or just the question. | It can add selected memories to the prompt. |
+| Does the model's context window get bigger? | No. | No. The selected text still uses part of the existing window. |
+| Are correct answers guaranteed? | No. | No. Retrieval can miss relevant information or include outdated information. |
+| Is the AI model included? | Depends on the application. | No model is required for the memory page; a chat application needs a separate model. |
+| Are token savings proven? | Depends on the application. | Not yet established against a real model and consistent baseline. |

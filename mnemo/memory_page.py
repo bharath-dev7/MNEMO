@@ -9,8 +9,10 @@ from mnemo.manager import MemoryManager
 
 
 def make_handler(manager, token):
+    """Build a request handler for one local server and its form token."""
     class Handler(BaseHTTPRequestHandler):
         def valid_host(self):
+            # Only accept the exact local address printed when the server starts.
             return self.headers.get('Host', '') == f'127.0.0.1:{self.server.server_port}'
 
         def do_GET(self):
@@ -22,12 +24,13 @@ def make_handler(manager, token):
                 return
             rows = []
             for item in manager.list_memories():
+                # Memories are user-controlled text; escape them before rendering HTML.
                 mid = html.escape(item.id, quote=True)
                 content = html.escape(item.content)
                 status = html.escape(str(item.status))
                 rows.append(f'''<article><form method="post"><input type="hidden" name="token" value="{token}">
                   <input type="hidden" name="id" value="{mid}"><label>Memory<textarea name="content" required>{content}</textarea></label>
-                  <small>Status: {status} � ID: {mid}</small><div><button name="action" value="edit">Save changes</button>
+                  <small>Status: {status} - ID: {mid}</small><div><button name="action" value="edit">Save changes</button>
                   <button name="action" value="delete" class="delete" onclick="return confirm('Delete this memory permanently?')">Delete</button></div></form></article>''')
             cards = ''.join(rows) or '<p>No memories yet. Add one below.</p>'
             page = f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
